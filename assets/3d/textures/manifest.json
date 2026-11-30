@@ -1,0 +1,51 @@
+{
+  "version": "1.0.0",
+  "category": "3d-pbr-textures",
+  "textures": [
+    {
+      "id": "circuit-board",
+      "name": "Printed Circuit Board (PCB) Traces",
+      "filename": "circuit-board.svg",
+      "channels": ["albedo", "emissive", "normal"],
+      "recommendedRoughness": 0.35,
+      "recommendedMetalness": 0.85,
+      "purpose": "Silicon die carriers, motherboard substrates, and tech hardware surfaces"
+    },
+    {
+      "id": "carbon-fiber",
+      "name": "Twill Weave Carbon Fiber",
+      "filename": "carbon-fiber.svg",
+      "channels": ["albedo", "normal", "roughness"],
+      "recommendedRoughness": 0.25,
+      "recommendedMetalness": 0.1,
+      "purpose": "Aerospace housings, high-strength structural enclosures, and premium hardware"
+    },
+    {
+      "id": "brushed-metal",
+      "name": "Anisotropic Brushed Titanium / Aluminum",
+      "filename": "brushed-metal.svg",
+      "channels": ["roughness", "normal"],
+      "recommendedRoughness": 0.18,
+      "recommendedMetalness": 0.95,
+      "purpose": "CNC machined industrial products, heat spreaders, and acoustic audio enclosures"
+    },
+    {
+      "id": "hex-grid",
+      "name": "Hexagonal Sci-Fi Shielding Grid",
+      "filename": "hex-grid.svg",
+      "channels": ["albedo", "emissive"],
+      "recommendedRoughness": 0.5,
+      "recommendedMetalness": 0.7,
+      "purpose": "Holographic projections, energy barriers, and spatial ground grids"
+    },
+    {
+      "id": "starfield",
+      "name": "Deep Space Cosmic Skybox Panorama",
+      "filename": "starfield.svg",
+      "channels": ["emissive"],
+      "recommendedRoughness": 1.0,
+      "recommendedMetalness": 0.0,
+      "purpose": "Celestial sphere environment mapping and distant interstellar void"
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+<svg width="64" height="64" viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="cfGrad1" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1E293B"/>
+      <stop offset="50%" stop-color="#0F172A"/>
+      <stop offset="100%" stop-color="#020617"/>
+    </linearGradient>
+    <linearGradient id="cfGrad2" x1="0%" y1="100%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#334155"/>
+      <stop offset="50%" stop-color="#1E293B"/>
+      <stop offset="100%" stop-color="#0F172A"/>
+    </linearGradient>
+  </defs>
+  <rect width="64" height="64" fill="#090D16"/>
+  <!-- Twill Weave Blocks -->
+  <rect x="0" y="0" width="30" height="14" rx="2" fill="url(#cfGrad1)"/>
+  <rect x="32" y="16" width="30" height="14" rx="2" fill="url(#cfGrad1)"/>
+  <rect x="0" y="32" width="30" height="14" rx="2" fill="url(#cfGrad1)"/>
+  <rect x="32" y="48" width="30" height="14" rx="2" fill="url(#cfGrad1)"/>
+
+  <rect x="32" y="0" width="14" height="30" rx="2" fill="url(#cfGrad2)"/>
+  <rect x="16" y="16" width="14" height="30" rx="2" fill="url(#cfGrad2)"/>
+  <rect x="48" y="32" width="14" height="30" rx="2" fill="url(#cfGrad2)"/>
+  <rect x="0" y="48" width="14" height="30" rx="2" fill="url(#cfGrad2)"/>
+</svg>

@@ -1,0 +1,175 @@
+<svg xmlns="http://www.w3.org/2000/svg"
+     xmlns:xlink="http://www.w3.org/1999/xlink"
+     viewBox="0 0 1200 800"
+     width="100%"
+     height="100%"
+     version="1.1"
+     id="brand-apex-quantum"
+     role="img"
+     aria-labelledby="brand-title brand-desc">
+  <title id="brand-title">Apex Quantum Brand Identity System</title>
+  <desc id="brand-desc">Complete brand system showcase for Apex Quantum featuring primary lockup, clear space rules, and monochrome dark and light variants.</desc>
+
+  <defs id="defs-brand">
+    <!-- Brand Primary Gradient -->
+    <linearGradient id="grad-apex-cyan" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#22D3EE" />
+      <stop offset="50%" stop-color="#06B6D4" />
+      <stop offset="100%" stop-color="#4F46E5" />
+    </linearGradient>
+
+    <!-- Light Tile Brand Gradient -->
+    <linearGradient id="grad-apex-light" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0284C7" />
+      <stop offset="100%" stop-color="#312E81" />
+    </linearGradient>
+  </defs>
+
+  <!-- Canvas Background Plate -->
+  <rect id="canvas-plate" width="1200" height="800" fill="#07090E" />
+
+  <!-- Grid Accents -->
+  <line x1="60" y1="120" x2="1140" y2="120" stroke="#1E293B" stroke-width="1.5" />
+  <line x1="600" y1="120" x2="600" y2="740" stroke="#1E293B" stroke-width="1" stroke-dasharray="4,4" />
+
+  <!-- Section 1: System Header -->
+  <g id="system-header">
+    <text x="60" y="70" font-family="system-ui, -apple-system, sans-serif" font-size="28" font-weight="800" fill="#FFFFFF" letter-spacing="2">
+      APEX QUANTUM <tspan fill="#22D3EE">//</tspan> BRAND SYSTEM
+    </text>
+    <text x="60" y="98" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#64748B" letter-spacing="1">
+      MASTER LOGOMARK, CLEAR SPACE GEOMETRY &amp; APPLICATION MATRIX
+    </text>
+  </g>
+
+  <!-- Section 2: Primary Horizontal Lockup (Top Left) -->
+  <g id="primary-horizontal-lockup" transform="translate(60, 180)">
+    <text x="0" y="24" font-family="system-ui, sans-serif" font-size="12" font-weight="700" fill="#94A3B8" letter-spacing="1.5">
+      01. PRIMARY HORIZONTAL LOCKUP
+    </text>
+
+    <!-- Symbol Geometry: Interlocking Quantum Vortex Prisms -->
+    <g id="primary-symbol" transform="translate(40, 70)">
+      <!-- Outer Prism 1 -->
+      <path d="M 50 0 L 100 86.6 L 75 86.6 L 37.5 21.65 Z" fill="url(#grad-apex-cyan)" />
+      <!-- Outer Prism 2 -->
+      <path d="M 100 86.6 L 0 86.6 L 12.5 65 L 75 65 Z" fill="url(#grad-apex-cyan)" opacity="0.85" />
+      <!-- Outer Prism 3 -->
+      <path d="M 0 86.6 L 50 0 L 62.5 21.65 L 25 86.6 Z" fill="url(#grad-apex-cyan)" opacity="0.7" />
+      <!-- Core Energy Spark -->
+      <circle cx="50" cy="57.7" r="10" fill="#FFFFFF" />
+    </g>
+
+    <!-- Wordmark & Subtitle -->
+    <text x="175" y="125" font-family="system-ui, -apple-system, sans-serif" font-size="44" font-weight="900" fill="#FFFFFF" letter-spacing="3">
+      APEX
+    </text>
+    <text x="315" y="125" font-family="system-ui, -apple-system, sans-serif" font-size="44" font-weight="300" fill="#22D3EE" letter-spacing="3">
+      QUANTUM
+    </text>
+    <text x="178" y="152" font-family="system-ui, -apple-system, sans-serif" font-size="12" font-weight="600" fill="#64748B" letter-spacing="6">
+      AUTONOMOUS DISTRIBUTED INTELLIGENCE
+    </text>
+  </g>
+
+  <!-- Section 3: Clear Space & Construction Guide (Top Right) -->
+  <g id="clear-space-guide" transform="translate(660, 180)">
+    <text x="0" y="24" font-family="system-ui, sans-serif" font-size="12" font-weight="700" fill="#94A3B8" letter-spacing="1.5">
+      02. CLEAR SPACE &amp; EXCLUSION ZONE (X = 30px)
+    </text>
+
+    <!-- Exclusion Boundary Container -->
+    <g transform="translate(140, 60)">
+      <!-- Outer exclusion dashed box -->
+      <rect x="-30" y="-30" width="160" height="150" fill="none" stroke="#06B6D4" stroke-width="1.5" stroke-dasharray="4,4" opacity="0.6" />
+      <!-- Inner boundary solid box -->
+      <rect x="0" y="0" width="100" height="90" fill="#0F172A" stroke="#334155" stroke-width="1" />
+
+      <!-- Centered Symbol -->
+      <g transform="translate(0, 2)">
+        <path d="M 50 0 L 100 86.6 L 75 86.6 L 37.5 21.65 Z" fill="url(#grad-apex-cyan)" />
+        <path d="M 100 86.6 L 0 86.6 L 12.5 65 L 75 65 Z" fill="url(#grad-apex-cyan)" opacity="0.85" />
+        <path d="M 0 86.6 L 50 0 L 62.5 21.65 L 25 86.6 Z" fill="url(#grad-apex-cyan)" opacity="0.7" />
+        <circle cx="50" cy="57.7" r="10" fill="#FFFFFF" />
+      </g>
+
+      <!-- Dimension Callout X -->
+      <text x="-22" y="-12" font-family="monospace" font-size="11" fill="#22D3EE">X</text>
+      <text x="110" y="-12" font-family="monospace" font-size="11" fill="#22D3EE">X</text>
+      <text x="-22" y="105" font-family="monospace" font-size="11" fill="#22D3EE">X</text>
+      <text x="110" y="105" font-family="monospace" font-size="11" fill="#22D3EE">X</text>
+    </g>
+
+    <text x="40" y="245" font-family="system-ui, sans-serif" font-size="13" fill="#64748B">
+      Maintain minimum exclusion clearance of 1X around all edges.
+    </text>
+  </g>
+
+  <!-- Section 4: Color Tokens (Bottom Left) -->
+  <g id="color-token-palette" transform="translate(60, 480)">
+    <text x="0" y="24" font-family="system-ui, sans-serif" font-size="12" font-weight="700" fill="#94A3B8" letter-spacing="1.5">
+      03. CHROMATIC DESIGN TOKENS
+    </text>
+
+    <!-- Swatch 1: Cyan -->
+    <g transform="translate(0, 45)">
+      <rect width="105" height="70" rx="8" fill="#06B6D4" />
+      <text x="12" y="105" font-family="monospace" font-size="12" font-weight="700" fill="#FFFFFF">#06B6D4</text>
+      <text x="12" y="122" font-family="system-ui, sans-serif" font-size="11" fill="#64748B">Quantum Cyan</text>
+    </g>
+
+    <!-- Swatch 2: Indigo -->
+    <g transform="translate(125, 45)">
+      <rect width="105" height="70" rx="8" fill="#4F46E5" />
+      <text x="12" y="105" font-family="monospace" font-size="12" font-weight="700" fill="#FFFFFF">#4F46E5</text>
+      <text x="12" y="122" font-family="system-ui, sans-serif" font-size="11" fill="#64748B">Deep Indigo</text>
+    </g>
+
+    <!-- Swatch 3: Obsidian Slate -->
+    <g transform="translate(250, 45)">
+      <rect width="105" height="70" rx="8" fill="#0F172A" stroke="#334155" stroke-width="1" />
+      <text x="12" y="105" font-family="monospace" font-size="12" font-weight="700" fill="#FFFFFF">#0F172A</text>
+      <text x="12" y="122" font-family="system-ui, sans-serif" font-size="11" fill="#64748B">Slate Obsidian</text>
+    </g>
+
+    <!-- Swatch 4: Pure White Core -->
+    <g transform="translate(375, 45)">
+      <rect width="105" height="70" rx="8" fill="#FFFFFF" />
+      <text x="12" y="105" font-family="monospace" font-size="12" font-weight="700" fill="#FFFFFF">#FFFFFF</text>
+      <text x="12" y="122" font-family="system-ui, sans-serif" font-size="11" fill="#64748B">Core White</text>
+    </g>
+  </g>
+
+  <!-- Section 5: Monochrome Variants (Bottom Right) -->
+  <g id="monochrome-variants" transform="translate(660, 480)">
+    <text x="0" y="24" font-family="system-ui, sans-serif" font-size="12" font-weight="700" fill="#94A3B8" letter-spacing="1.5">
+      04. APPLICATION TILES (DARK &amp; LIGHT EMBED)
+    </text>
+
+    <!-- Dark Application Tile -->
+    <g transform="translate(0, 45)">
+      <rect width="220" height="150" rx="10" fill="#0B0F19" stroke="#1E293B" stroke-width="1.5" />
+      <g transform="translate(30, 45) scale(0.6)">
+        <path d="M 50 0 L 100 86.6 L 75 86.6 L 37.5 21.65 Z" fill="#FFFFFF" />
+        <path d="M 100 86.6 L 0 86.6 L 12.5 65 L 75 65 Z" fill="#FFFFFF" opacity="0.8" />
+        <path d="M 0 86.6 L 50 0 L 62.5 21.65 L 25 86.6 Z" fill="#FFFFFF" opacity="0.6" />
+        <circle cx="50" cy="57.7" r="10" fill="#22D3EE" />
+      </g>
+      <text x="105" y="80" font-family="system-ui, sans-serif" font-size="20" font-weight="800" fill="#FFFFFF">APEX</text>
+      <text x="105" y="102" font-family="system-ui, sans-serif" font-size="12" fill="#94A3B8">Dark Theme</text>
+    </g>
+
+    <!-- Light Application Tile -->
+    <g transform="translate(250, 45)">
+      <rect width="220" height="150" rx="10" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1.5" />
+      <g transform="translate(30, 45) scale(0.6)">
+        <path d="M 50 0 L 100 86.6 L 75 86.6 L 37.5 21.65 Z" fill="url(#grad-apex-light)" />
+        <path d="M 100 86.6 L 0 86.6 L 12.5 65 L 75 65 Z" fill="url(#grad-apex-light)" opacity="0.8" />
+        <path d="M 0 86.6 L 50 0 L 62.5 21.65 L 25 86.6 Z" fill="url(#grad-apex-light)" opacity="0.6" />
+        <circle cx="50" cy="57.7" r="10" fill="#0284C7" />
+      </g>
+      <text x="105" y="80" font-family="system-ui, sans-serif" font-size="20" font-weight="800" fill="#0F172A">APEX</text>
+      <text x="105" y="102" font-family="system-ui, sans-serif" font-size="12" fill="#64748B">Light Theme</text>
+    </g>
+  </g>
+</svg>

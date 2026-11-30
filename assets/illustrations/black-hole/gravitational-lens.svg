@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 600">
+  <defs>
+    <radialGradient id="distortionFade" cx="50%" cy="50%" r="50%">
+      <stop offset="30%" stop-color="#38BDF8" stop-opacity="0.3" />
+      <stop offset="70%" stop-color="#1E293B" stop-opacity="0.15" />
+      <stop offset="100%" stop-color="#020204" stop-opacity="0" />
+    </radialGradient>
+  </defs>
+
+  <!-- Spacetime Grid Warping Rings -->
+  <circle cx="500" cy="300" r="160" fill="none" stroke="#38BDF8" stroke-width="1.5" stroke-dasharray="6 4" opacity="0.35" />
+  <circle cx="500" cy="300" r="230" fill="none" stroke="#38BDF8" stroke-width="1.5" stroke-dasharray="8 6" opacity="0.25" />
+  <circle cx="500" cy="300" r="320" fill="none" stroke="#38BDF8" stroke-width="1" stroke-dasharray="10 8" opacity="0.15" />
+  <circle cx="500" cy="300" r="420" fill="none" stroke="#38BDF8" stroke-width="1" stroke-dasharray="12 10" opacity="0.1" />
+
+  <!-- Warped Crosshairs -->
+  <line x1="100" y1="300" x2="900" y2="300" stroke="#38BDF8" stroke-width="1" stroke-dasharray="4 6" opacity="0.2" />
+  <line x1="500" y1="50" x2="500" y2="550" stroke="#38BDF8" stroke-width="1" stroke-dasharray="4 6" opacity="0.2" />
+</svg>

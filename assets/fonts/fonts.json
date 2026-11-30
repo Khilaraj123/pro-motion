@@ -1,0 +1,67 @@
+{
+  "typographyCatalog": {
+    "heroDisplay": [
+      {
+        "name": "Space Grotesk",
+        "weights": [
+          700,
+          800
+        ],
+        "remotionPkg": "@remotion/google-fonts/SpaceGrotesk"
+      },
+      {
+        "name": "Syne",
+        "weights": [
+          800
+        ],
+        "remotionPkg": "@remotion/google-fonts/Syne"
+      },
+      {
+        "name": "Inter",
+        "weights": [
+          700,
+          900
+        ],
+        "remotionPkg": "@remotion/google-fonts/Inter"
+      }
+    ],
+    "monospaceTechnical": [
+      {
+        "name": "JetBrains Mono",
+        "weights": [
+          400,
+          500,
+          700
+        ],
+        "remotionPkg": "@remotion/google-fonts/JetBrainsMono"
+      },
+      {
+        "name": "Fira Code",
+        "weights": [
+          400,
+          600
+        ],
+        "remotionPkg": "@remotion/google-fonts/FiraCode"
+      }
+    ],
+    "editorialBody": [
+      {
+        "name": "Plus Jakarta Sans",
+        "weights": [
+          400,
+          500,
+          600
+        ],
+        "remotionPkg": "@remotion/google-fonts/PlusJakartaSans"
+      },
+      {
+        "name": "Outfit",
+        "weights": [
+          400,
+          600
+        ],
+        "remotionPkg": "@remotion/google-fonts/Outfit"
+      }
+    ]
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "categories": {
+    "uiClicks": [
+      {
+        "name": "ui_click_soft.wav",
+        "use": "Button press, node lock, selection",
+        "recommendedDurationMs": 80
+      },
+      {
+        "name": "ui_switch_toggle.wav",
+        "use": "State toggle, route switch",
+        "recommendedDurationMs": 120
+      }
+    ],
+    "whooshes": [
+      {
+        "name": "whoosh_fast_air.wav",
+        "use": "Camera zoom-in, rapid transition",
+        "recommendedDurationMs": 350
+      },
+      {
+        "name": "whoosh_subtle_pan.wav",
+        "use": "Scene horizontal slide",
+        "recommendedDurationMs": 500
+      }
+    ],
+    "impacts": [
+      {
+        "name": "impact_deep_thud.wav",
+        "use": "Hero title drop, server rack mount",
+        "recommendedDurationMs": 650
+      },
+      {
+        "name": "impact_digital_chime.wav",
+        "use": "Success 200 OK arrival",
+        "recommendedDurationMs": 400
+      }
+    ],
+    "digitalGlitches": [
+      {
+        "name": "digital_glitch_burst.wav",
+        "use": "Error 500, short circuit, cyber wipe",
+        "recommendedDurationMs": 200
+      }
+    ],
+    "ambientDrones": [
+      {
+        "name": "server_room_hum_loop.wav",
+        "use": "Background technical ambiance (vol 0.15)",
+        "loop": true
+      }
+    ]
+  },
+  "sourcingGuidelines": "Use royalty-free CC0 audio from freesound.org or soniss GDC packs."
+}

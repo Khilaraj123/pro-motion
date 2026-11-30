@@ -1,0 +1,118 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "DesignBrief",
+  "description": "Structured design specification for vector art and SVG asset production.",
+  "type": "object",
+  "required": ["project_name", "purpose", "dimensions", "style_archetype", "deliverables"],
+  "properties": {
+    "project_name": {
+      "type": "string",
+      "description": "Name or identifier of the design project."
+    },
+    "purpose": {
+      "type": "string",
+      "description": "Functional intent of the asset (e.g., brand logo, game character, editorial banner, UI icon)."
+    },
+    "target_audience": {
+      "type": "string",
+      "description": "Intended viewers, users, or platform context."
+    },
+    "target_environment": {
+      "type": "string",
+      "enum": ["web", "mobile", "game_engine", "print", "cross_platform"],
+      "default": "cross_platform",
+      "description": "Primary deployment target."
+    },
+    "dimensions": {
+      "type": "object",
+      "required": ["viewbox_width", "viewbox_height"],
+      "properties": {
+        "viewbox_width": { "type": "number", "minimum": 1 },
+        "viewbox_height": { "type": "number", "minimum": 1 },
+        "aspect_ratio": { "type": "string", "pattern": "^\\d+:\\d+$" },
+        "grid_size": { "type": "integer", "description": "Pixel grid unit (e.g. 16, 24, 32, 64)." }
+      }
+    },
+    "style_archetype": {
+      "type": "string",
+      "enum": [
+        "minimalist_flat",
+        "obsidian_neon",
+        "editorial_metaphor",
+        "comic_action_game",
+        "corporate_clean",
+        "custom"
+      ],
+      "description": "Aesthetic style archetype governing lines, lighting, and colors."
+    },
+    "color_palette": {
+      "type": "object",
+      "properties": {
+        "base_background": { "type": "string", "pattern": "^#([0-9a-fA-F]{3}|[0-9a-fA-F]{6})$" },
+        "primary": { "type": "string", "pattern": "^#([0-9a-fA-F]{3}|[0-9a-fA-F]{6})$" },
+        "secondary": { "type": "string", "pattern": "^#([0-9a-fA-F]{3}|[0-9a-fA-F]{6})$" },
+        "accent": { "type": "string", "pattern": "^#([0-9a-fA-F]{3}|[0-9a-fA-F]{6})$" },
+        "rim_highlight": { "type": "string", "pattern": "^#([0-9a-fA-F]{3}|[0-9a-fA-F]{6})$" },
+        "emissive_glow": { "type": "string", "pattern": "^#([0-9a-fA-F]{3}|[0-9a-fA-F]{6})$" },
+        "tokens": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": ["name", "value", "role"],
+            "properties": {
+              "name": { "type": "string" },
+              "value": { "type": "string" },
+              "role": { "type": "string" }
+            }
+          }
+        }
+      }
+    },
+    "typography": {
+      "type": "object",
+      "properties": {
+        "convert_to_paths": { "type": "boolean", "default": false },
+        "preferred_fonts": {
+          "type": "array",
+          "items": { "type": "string" }
+        },
+        "hierarchies": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": ["level", "font_family", "font_size", "font_weight"],
+            "properties": {
+              "level": { "type": "string" },
+              "font_family": { "type": "string" },
+              "font_size": { "type": "number" },
+              "font_weight": { "type": "string" }
+            }
+          }
+        }
+      }
+    },
+    "rigging_requirements": {
+      "type": "object",
+      "properties": {
+        "enabled": { "type": "boolean", "default": false },
+        "standard_layers": { "type": "integer", "default": 15 },
+        "concentric_caps": { "type": "boolean", "default": true },
+        "views_required": {
+          "type": "array",
+          "items": { "type": "string", "enum": ["front", "three_quarter", "side_profile", "back"] }
+        }
+      }
+    },
+    "deliverables": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "enum": ["source_svg", "preview_png", "rig_metadata", "svg_manifest", "pdf_export", "symbol_sheet"]
+      }
+    },
+    "constraints": {
+      "type": "array",
+      "items": { "type": "string" }
+    }
+  }
+}

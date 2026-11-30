@@ -1,0 +1,44 @@
+{
+  "asset_id": "example-simple-icon-shield-check",
+  "title": "Verified Shield Security Icon",
+  "version": "1.0.0",
+  "schema_version": "1.0.0",
+  "author": "Universal SVG Studio",
+  "dimensions": {
+    "viewbox": "0 0 24 24",
+    "width": 24,
+    "height": 24,
+    "aspect_ratio": "1:1"
+  },
+  "layers": [
+    { "index": 0, "id": "path-shield-shadow", "label": "Shadow", "element_count": 1, "has_pivot": false },
+    { "index": 1, "id": "path-shield-base", "label": "Shield Body", "element_count": 1, "has_pivot": false },
+    { "index": 2, "id": "path-shield-bevel", "label": "Specular Bevel", "element_count": 1, "has_pivot": false },
+    { "index": 3, "id": "path-checkmark", "label": "Verification Glyph", "element_count": 1, "has_pivot": false }
+  ],
+  "color_tokens": [
+    { "name": "primary_blue", "value": "#3B82F6", "role": "Base fill" },
+    { "name": "dark_blue", "value": "#1D4ED8", "role": "Gradient base" },
+    { "name": "highlight_blue", "value": "#93C5FD", "role": "Rim highlight" },
+    { "name": "white_glyph", "value": "#FFFFFF", "role": "Checkmark stroke" }
+  ],
+  "effects": {
+    "gradients_count": 2,
+    "filters_count": 0,
+    "clip_paths_count": 0,
+    "masks_count": 0
+  },
+  "validation_status": {
+    "level_4_passed": true,
+    "xml_valid": true,
+    "ids_unique": true,
+    "references_valid": true,
+    "bounds_valid": true,
+    "visual_qa_passed": true,
+    "inspected_preview_file": "shield-check.png",
+    "known_limitations": []
+  },
+  "export_artifacts": [
+    { "format": "svg", "path": "shield-check.svg" }
+  ]
+}

@@ -1,0 +1,259 @@
+<svg xmlns="http://www.w3.org/2000/svg"
+     xmlns:xlink="http://www.w3.org/1999/xlink"
+     xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+     viewBox="0 0 1024 1024"
+     width="100%"
+     height="100%"
+     version="1.1"
+     id="character-gurkha-arashi"
+     role="img"
+     aria-labelledby="char-title char-desc">
+  <title id="char-title">Gurkha Arashi - 2D Cutout Martial Character Rig</title>
+  <desc id="char-desc">Full 2D cutout rigged vector character with 15 standard layers, concentric overlap caps, authentic Dhaka Topi, and glowing recurve Kukri blade.</desc>
+
+  <defs id="defs-gurkha">
+    <!-- Crimson Scarf Fluid Gradient -->
+    <linearGradient id="grad-crimson-scarf" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0D0000" />
+      <stop offset="35%" stop-color="#3D0509" />
+      <stop offset="75%" stop-color="#8C1822" />
+      <stop offset="100%" stop-color="#A8242E" />
+    </linearGradient>
+
+    <!-- Electric Rim Lighting Gradient -->
+    <linearGradient id="grad-electric-rim" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#85A3FC" />
+      <stop offset="100%" stop-color="#4862A0" />
+    </linearGradient>
+
+    <!-- Legendary Kukri Blade Energy Gradient -->
+    <linearGradient id="grad-blade-energy" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#001824" />
+      <stop offset="40%" stop-color="#1B6B93" />
+      <stop offset="75%" stop-color="#5CE1E6" />
+      <stop offset="100%" stop-color="#FFFFFF" />
+    </linearGradient>
+
+    <!-- Emissive Multi-Stage Bloom Filter -->
+    <filter id="filter-cyan-glow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="3.5" result="blur-tight" />
+      <feGaussianBlur stdDeviation="7.5" result="blur-wide" />
+      <feMerge>
+        <feMergeNode in="blur-wide" />
+        <feMergeNode in="blur-tight" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+  </defs>
+
+  <!-- Background Ambience for contrast inspection -->
+  <rect id="backdrop-plate" width="1024" height="1024" fill="#10141B" />
+
+  <!-- Layer 00: Ground Shadow -->
+  <g id="layer-00-ground" inkscape:groupmode="layer" inkscape:label="00_Ground_Shadow">
+    <ellipse cx="512" cy="940" rx="340" ry="28" fill="#000000" opacity="0.45" />
+    <ellipse cx="512" cy="940" rx="220" ry="18" fill="#000000" opacity="0.8" />
+  </g>
+
+  <!-- Layer 01: Scarf Back Tails -->
+  <g id="layer-01-scarf-back" inkscape:groupmode="layer" inkscape:label="01_Scarf_Back" data-pivot-x="480" data-pivot-y="240">
+    <path id="scarf-tail-1"
+          d="M 480 240 C 380 260, 260 220, 160 280 C 240 320, 360 300, 475 260 Z"
+          fill="url(#grad-crimson-scarf)" />
+    <path id="scarf-tail-2"
+          d="M 470 255 C 340 310, 220 330, 110 420 C 210 420, 320 380, 465 270 Z"
+          fill="url(#grad-crimson-scarf)" />
+  </g>
+
+  <!-- Layer 02: Back Weapon Sheath -->
+  <g id="layer-02-back-weapon" inkscape:groupmode="layer" inkscape:label="02_Back_Weapon">
+    <path id="sheath-cross-strap" d="M 460 280 L 555 450 L 540 455 L 448 285 Z" fill="#241E1C" />
+    <path id="scabbard-body" d="M 430 260 L 400 220 L 415 210 L 450 250 Z" fill="#08070A" stroke="#85A3FC" stroke-width="1" />
+  </g>
+
+  <!-- Layer 03: Far Arm (Left) -->
+  <g id="layer-03-far-arm" inkscape:groupmode="layer" inkscape:label="03_Far_Arm_Left" data-pivot-x="470" data-pivot-y="255">
+    <!-- Shoulder concentric overlap cap (R=24) -->
+    <circle cx="470" cy="255" r="24" fill="#08070A" />
+    <!-- Far Upper Arm & Forearm in defensive balance pose -->
+    <path id="far-arm-path"
+          d="M 450 250 C 420 310, 410 380, 395 440 L 420 450 C 440 390, 460 320, 485 265 Z"
+          fill="#08070A" stroke="#4862A0" stroke-width="1.5" />
+    <!-- Far Hand / Guard Fist -->
+    <circle cx="395" cy="455" r="16" fill="#08070A" />
+  </g>
+
+  <!-- Layer 04: Far Leg (Left - Rear Planted) -->
+  <g id="layer-04-far-leg" inkscape:groupmode="layer" inkscape:label="04_Far_Leg_Left" data-pivot-x="475" data-pivot-y="470">
+    <!-- Hip concentric cap (R=26) concealed under skirt -->
+    <circle cx="475" cy="470" r="26" fill="#050406" />
+    <!-- Far Thigh -->
+    <path id="far-thigh" d="M 450 470 L 430 680 L 475 680 L 495 470 Z" fill="#050406" />
+    <!-- Far Knee Concentric Cap (R=22) -->
+    <circle cx="452" cy="680" r="22" fill="#08070A" />
+    <!-- Far Shin & Tabi Boot -->
+    <path id="far-shin" d="M 432 680 L 420 920 L 470 920 L 474 680 Z" fill="#08070A" />
+    <path id="far-boot" d="M 405 920 L 475 920 L 475 934 L 395 934 Z" fill="#050406" />
+  </g>
+
+  <!-- Layer 05: Torso Core -->
+  <g id="layer-05-torso" inkscape:groupmode="layer" inkscape:label="05_Torso" data-pivot-x="512" data-pivot-y="440">
+    <!-- Obsidian Torso Body Mass -->
+    <path id="torso-mass"
+          d="M 470 255 C 470 240, 554 240, 554 255 L 565 440 L 460 440 Z"
+          fill="#000000" />
+    <!-- Daura Crossover Wrap Lapel & Ties -->
+    <path id="daura-lapel-crease"
+          d="M 490 250 L 545 380 L 512 440"
+          fill="none"
+          stroke="#242222"
+          stroke-width="3" />
+    <!-- Electric Rim Lighting along Torso Right Spine -->
+    <path id="torso-rim-stroke"
+          d="M 554 255 L 565 440"
+          fill="none"
+          stroke="url(#grad-electric-rim)"
+          stroke-width="2.5" />
+    <!-- Patuka Waist Belt Sash -->
+    <rect id="patuka-sash" x="458" y="420" width="108" height="35" rx="4" fill="#141113" stroke="#85A3FC" stroke-width="1.5" />
+  </g>
+
+  <!-- Layer 06: Kachhad Skirt Wrap (Hip Masking) -->
+  <g id="layer-06-kachhad" inkscape:groupmode="layer" inkscape:label="06_Kachhad_Skirt">
+    <!-- Pleated martial wrap concealing both hip joints -->
+    <path id="kachhad-wrap"
+          d="M 455 445 L 568 445 L 585 550 L 440 550 Z"
+          fill="#000000" />
+    <!-- Skirt Pleat Creases -->
+    <line x1="480" y1="445" x2="475" y2="550" stroke="#1B191A" stroke-width="2" />
+    <line x1="512" y1="445" x2="512" y2="550" stroke="#1B191A" stroke-width="2" />
+    <line x1="544" y1="445" x2="550" y2="550" stroke="#1B191A" stroke-width="2" />
+    <!-- Decorative Rim Hem Along Bottom -->
+    <path id="kachhad-hem" d="M 440 550 L 585 550" stroke="#85A3FC" stroke-width="2.5" />
+  </g>
+
+  <!-- Layer 07: Near Leg (Right - Lead Lunge) -->
+  <g id="layer-07-near-leg" inkscape:groupmode="layer" inkscape:label="07_Near_Leg_Right" data-pivot-x="540" data-pivot-y="470">
+    <!-- Hip concentric cap (R=28) concealed under skirt -->
+    <circle cx="540" cy="470" r="28" fill="#000000" />
+    <!-- Lead Thigh with Forward Lunge Curve -->
+    <path id="near-thigh"
+          d="M 515 470 C 530 540, 560 620, 580 690 L 630 680 C 605 600, 570 520, 565 470 Z"
+          fill="#000000" />
+    <path id="near-thigh-rim"
+          d="M 565 470 C 570 520, 605 600, 630 680"
+          fill="none" stroke="url(#grad-electric-rim)" stroke-width="3" />
+
+    <!-- Knee Concentric Overlap Cap (R=24) -->
+    <circle cx="605" cy="685" r="24" fill="#000000" />
+
+    <!-- Shin & Gaiters with Ribbon Straps -->
+    <path id="near-shin"
+          d="M 585 685 L 610 915 L 665 915 L 625 685 Z"
+          fill="#08070A" />
+    <!-- Gaiter Ties -->
+    <line x1="588" y1="740" x2="635" y2="760" stroke="#351E1A" stroke-width="2.5" />
+    <line x1="595" y1="800" x2="645" y2="820" stroke="#351E1A" stroke-width="2.5" />
+    <line x1="602" y1="860" x2="655" y2="880" stroke="#8C1822" stroke-width="3" />
+
+    <!-- Tabi Boot Contacting Ground at Y=934 -->
+    <path id="near-tabi-boot"
+          d="M 590 915 L 685 915 C 695 922, 695 934, 680 934 L 590 934 Z"
+          fill="#000000" stroke="#38BDF8" stroke-width="1.5" />
+  </g>
+
+  <!-- Layer 08: Head & Authentic Dhaka Topi -->
+  <g id="layer-08-head" inkscape:groupmode="layer" inkscape:label="08_Head" data-pivot-x="512" data-pivot-y="240">
+    <!-- Neck Collar Midpoint & Base Contour -->
+    <path id="head-base"
+          d="M 485 240 C 475 190, 480 150, 512 150 C 544 150, 549 190, 539 240 Z"
+          fill="#000000" />
+    
+    <!-- Authentic Origami Dhaka Topi -->
+    <!-- Slanted Triangular Crest Peak at (505, 75) + Raked Rear Slope -->
+    <polygon id="dhaka-topi-shape"
+             points="470,175 505,75 558,125 550,175"
+             fill="#000000" />
+    <!-- Electric Rim Stroke on Crest Peak -->
+    <path id="dhaka-topi-crest-rim"
+          d="M 470 175 L 505 75 L 558 125"
+          fill="none"
+          stroke="url(#grad-electric-rim)"
+          stroke-width="3"
+          stroke-linejoin="round" />
+    <!-- Traditional Geometric Dhaka Creases -->
+    <polygon points="505,100 520,120 505,140 490,120" fill="#1E283E" stroke="#85A3FC" stroke-width="1" />
+
+    <!-- Glowing Eye Slit with Cyan Aura & White Core -->
+    <g id="head-glowing-eyes" filter="url(#filter-cyan-glow)">
+      <!-- Left Eye Slit -->
+      <polygon points="492,185 506,188 496,192" fill="#5CE1E6" />
+      <polygon points="494,186 504,188 497,191" fill="#FFFFFF" />
+      <!-- Right Eye Slit -->
+      <polygon points="518,188 532,185 528,192" fill="#5CE1E6" />
+      <polygon points="520,188 530,186 527,191" fill="#FFFFFF" />
+    </g>
+  </g>
+
+  <!-- Layer 09: Front Scarf Collar -->
+  <g id="layer-09-scarf-collar" inkscape:groupmode="layer" inkscape:label="09_Scarf_Collar">
+    <path id="scarf-throat-loop"
+          d="M 475 235 C 500 248, 524 248, 549 235 C 540 265, 484 265, 475 235 Z"
+          fill="#8C1822" stroke="#A8242E" stroke-width="1.5" />
+  </g>
+
+  <!-- Layer 10: Near Arm & Legendary Glowing Kukri -->
+  <g id="layer-10-near-arm" inkscape:groupmode="layer" inkscape:label="10_Near_Arm_Right" data-pivot-x="535" data-pivot-y="245">
+    <!-- Shoulder Concentric Overlap Cap (R=26) inside sleeve -->
+    <circle cx="535" cy="245" r="26" fill="#000000" />
+    
+    <!-- Lead Upper Arm -->
+    <path id="near-upper-arm"
+          d="M 520 245 C 530 310, 560 370, 590 410 L 625 395 C 595 350, 565 290, 555 245 Z"
+          fill="#000000" />
+    <path id="near-upper-arm-rim"
+          d="M 555 245 C 565 290, 595 350, 625 395"
+          fill="none" stroke="url(#grad-electric-rim)" stroke-width="3" />
+
+    <!-- Elbow Concentric Overlap Cap (R=21) -->
+    <circle cx="608" cy="402" r="21" fill="#000000" />
+
+    <!-- Forearm driving forward to weapon grip -->
+    <path id="near-forearm"
+          d="M 595 402 L 670 475 L 700 455 L 620 395 Z"
+          fill="#000000" />
+
+    <!-- Weapon Group: Legendary Glowing Kukri with Kauda Notch -->
+    <g id="weapon-kukri" data-pivot-x="685" data-pivot-y="465" transform="rotate(-15, 685, 465)">
+      <!-- Flared Horn Pommel & Grip -->
+      <path id="kukri-pommel" d="M 685 465 L 665 490 L 678 498 L 695 470 Z" fill="#08070A" stroke="#351E1A" stroke-width="1.5" />
+      
+      <!-- Hand Fist wrapping firmly around grip -->
+      <circle cx="682" cy="468" r="15" fill="#08070A" stroke="#242222" stroke-width="1.5" />
+
+      <!-- Bolster & Traditional Cho / Kauda Cow-Hoof Notch -->
+      <path id="kukri-kauda-notch"
+            d="M 696 460 L 708 450 L 702 444 L 708 438 L 715 445 Z"
+            fill="#000000" />
+
+      <!-- Heavy Stepped Spine (Obsidian Black with Blue Specular Line) -->
+      <path id="kukri-spine"
+            d="M 715 445 L 810 390 L 890 320 L 880 335 L 800 405 L 710 455 Z"
+            fill="#000000" stroke="#85A3FC" stroke-width="1.5" />
+
+      <!-- Glowing Recurve Cutting Belly with Energy Gradient & Filter -->
+      <path id="kukri-cutting-belly"
+            d="M 710 455 C 760 480, 840 450, 890 320 C 830 380, 770 430, 710 455 Z"
+            fill="url(#grad-blade-energy)"
+            filter="url(#filter-cyan-glow)" />
+
+      <!-- Razor White Cutting Edge -->
+      <path id="kukri-blade-edge"
+            d="M 710 455 C 760 480, 840 450, 890 320"
+            fill="none"
+            stroke="#FFFFFF"
+            stroke-width="2"
+            stroke-linecap="round" />
+    </g>
+  </g>
+</svg>

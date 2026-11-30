@@ -1,0 +1,45 @@
+{
+  "asset_id": "example-editorial-tech-oasis",
+  "title": "The Neon Cyber-Oasis",
+  "version": "1.0.0",
+  "schema_version": "1.0.0",
+  "author": "Universal SVG Studio",
+  "dimensions": {
+    "viewbox": "0 0 1920 1080",
+    "width": 1920,
+    "height": 1080,
+    "aspect_ratio": "16:9"
+  },
+  "layers": [
+    { "index": 0, "id": "layer-sky", "label": "Sky & Moons", "element_count": 4, "has_pivot": false },
+    { "index": 1, "id": "layer-dunes-distant", "label": "Distant Dunes", "element_count": 2, "has_pivot": false },
+    { "index": 2, "id": "layer-dunes-mid", "label": "Midground Dunes & Pool", "element_count": 3, "has_pivot": false },
+    { "index": 3, "id": "layer-cyber-palm", "label": "Cyber Palm Focal Point", "element_count": 7, "has_pivot": true, "pivot": { "x": 785, "y": 440 } },
+    { "index": 4, "id": "layer-dunes-foreground", "label": "Foreground Dunes", "element_count": 2, "has_pivot": false }
+  ],
+  "color_tokens": [
+    { "name": "space_dusk", "value": "#070913", "role": "Zenith night sky" },
+    { "name": "horizon_glow", "value": "#581C44", "role": "Dusk horizon warmth" },
+    { "name": "cyber_cyan", "value": "#38BDF8", "role": "Neural canopy emissive" },
+    { "name": "desert_obsidian", "value": "#06040A", "role": "Foreground dune mass" }
+  ],
+  "effects": {
+    "gradients_count": 6,
+    "filters_count": 1,
+    "clip_paths_count": 0,
+    "masks_count": 0
+  },
+  "validation_status": {
+    "level_4_passed": true,
+    "xml_valid": true,
+    "ids_unique": true,
+    "references_valid": true,
+    "bounds_valid": true,
+    "visual_qa_passed": true,
+    "inspected_preview_file": "tech-oasis.png",
+    "known_limitations": []
+  },
+  "export_artifacts": [
+    { "format": "svg", "path": "tech-oasis.svg" }
+  ]
+}

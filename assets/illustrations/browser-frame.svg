@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 260">
+  <rect x="4" y="4" width="392" height="252" rx="10" fill="#0F172A" stroke="#334155" stroke-width="2"/>
+  <path d="M4 4 L396 4 C396 4 396 40 396 40 L4 40 Z" fill="#1E293B"/>
+  <circle cx="24" cy="22" r="5" fill="#EF4444"/>
+  <circle cx="40" cy="22" r="5" fill="#F59E0B"/>
+  <circle cx="56" cy="22" r="5" fill="#10B981"/>
+  <rect x="80" y="12" width="240" height="20" rx="4" fill="#0F172A" stroke="#334155" stroke-width="1"/>
+  <text x="92" y="26" fill="#94A3B8" font-family="monospace" font-size="10">https://api.domain.internal/checkout</text>
+</svg>

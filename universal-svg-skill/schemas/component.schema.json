@@ -1,0 +1,64 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "SVGComponent",
+  "description": "Definition schema for reusable, modular, parametric SVG components.",
+  "type": "object",
+  "required": ["component_id", "name", "category", "anchor_pivot", "bounding_box"],
+  "properties": {
+    "component_id": { "type": "string" },
+    "name": { "type": "string" },
+    "category": {
+      "type": "string",
+      "enum": ["headgear", "weapon", "garment", "limb", "footwear", "face", "prop", "ui_element", "symbol"]
+    },
+    "slot_compatibility": {
+      "type": "array",
+      "items": { "type": "string" },
+      "description": "Rigging or UI slots this component can plug into."
+    },
+    "anchor_pivot": {
+      "type": "object",
+      "required": ["x", "y"],
+      "properties": {
+        "x": { "type": "number", "description": "Local X origin for alignment." },
+        "y": { "type": "number", "description": "Local Y origin for alignment." }
+      }
+    },
+    "bounding_box": {
+      "type": "object",
+      "required": ["min_x", "min_y", "max_x", "max_y"],
+      "properties": {
+        "min_x": { "type": "number" },
+        "min_y": { "type": "number" },
+        "max_x": { "type": "number" },
+        "max_y": { "type": "number" }
+      }
+    },
+    "parameters": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["param_name", "type", "default_value"],
+        "properties": {
+          "param_name": { "type": "string" },
+          "type": { "type": "string", "enum": ["color", "number", "boolean", "gradient_id"] },
+          "default_value": { "type": ["string", "number", "boolean"] },
+          "description": { "type": "string" }
+        }
+      }
+    },
+    "dependencies": {
+      "type": "object",
+      "properties": {
+        "required_defs": {
+          "type": "array",
+          "items": { "type": "string" }
+        },
+        "required_filters": {
+          "type": "array",
+          "items": { "type": "string" }
+        }
+      }
+    }
+  }
+}

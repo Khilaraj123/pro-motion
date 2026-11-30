@@ -1,0 +1,145 @@
+<svg xmlns="http://www.w3.org/2000/svg"
+     xmlns:xlink="http://www.w3.org/1999/xlink"
+     viewBox="0 0 1920 1080"
+     width="100%"
+     height="100%"
+     version="1.1"
+     id="editorial-tech-oasis"
+     role="img"
+     aria-labelledby="scene-title scene-desc">
+  <title id="scene-title">The Neon Cyber-Oasis</title>
+  <desc id="scene-desc">A futuristic desert landscape featuring geometric dunes, distant twin moons, and a glowing solar-neural palm tree.</desc>
+
+  <defs id="defs-oasis">
+    <!-- Atmospheric Sky Gradient -->
+    <linearGradient id="grad-sky" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#070913" />
+      <stop offset="45%" stop-color="#141B34" />
+      <stop offset="75%" stop-color="#2D1B4E" />
+      <stop offset="100%" stop-color="#581C44" />
+    </linearGradient>
+
+    <!-- Dune Foreground Gradients -->
+    <linearGradient id="grad-dune-far" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1E1638" />
+      <stop offset="100%" stop-color="#0E0A1E" />
+    </linearGradient>
+    <linearGradient id="grad-dune-mid" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#2A1635" />
+      <stop offset="100%" stop-color="#0C0816" />
+    </linearGradient>
+    <linearGradient id="grad-dune-near" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#180D26" />
+      <stop offset="100%" stop-color="#06040A" />
+    </linearGradient>
+
+    <!-- Cyber Palm Trunk Gradient -->
+    <linearGradient id="grad-cyber-trunk" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#05070B" />
+      <stop offset="35%" stop-color="#0F172A" />
+      <stop offset="85%" stop-color="#38BDF8" />
+      <stop offset="100%" stop-color="#E0F2FE" />
+    </linearGradient>
+
+    <!-- Emissive Neural Frond Gradient -->
+    <linearGradient id="grad-frond-energy" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0284C7" />
+      <stop offset="60%" stop-color="#38BDF8" />
+      <stop offset="90%" stop-color="#A5F3FC" />
+      <stop offset="100%" stop-color="#FFFFFF" />
+    </linearGradient>
+
+    <!-- Gaussian Glow Filter for Cyber Palm -->
+    <filter id="filter-palm-glow" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="6" result="blur-soft" />
+      <feGaussianBlur stdDeviation="16" result="blur-wide" />
+      <feMerge>
+        <feMergeNode in="blur-wide" />
+        <feMergeNode in="blur-soft" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+  </defs>
+
+  <!-- Layer 01: Sky & Celestial Moons -->
+  <g id="layer-sky">
+    <rect id="sky-backdrop" width="1920" height="1080" fill="url(#grad-sky)" />
+    <!-- Distant Giant Moon -->
+    <circle id="moon-major" cx="1380" cy="360" r="140" fill="#FFE4E6" opacity="0.12" />
+    <circle id="moon-major-rim" cx="1380" cy="360" r="140" fill="none" stroke="#F43F5E" stroke-width="2" opacity="0.4" />
+    <!-- Minor Blue Satellite -->
+    <circle id="moon-minor" cx="1220" cy="240" r="45" fill="#38BDF8" opacity="0.35" />
+  </g>
+
+  <!-- Layer 02: Far Background Dunes -->
+  <g id="layer-dunes-distant">
+    <path id="path-dune-far"
+          d="M 0 740 Q 420 620, 880 710 T 1920 680 L 1920 1080 L 0 1080 Z"
+          fill="url(#grad-dune-far)" />
+    <path id="path-dune-ridge-far"
+          d="M 0 740 Q 420 620, 880 710 T 1920 680"
+          fill="none"
+          stroke="#818CF8"
+          stroke-width="1.5"
+          opacity="0.3" />
+  </g>
+
+  <!-- Layer 03: Midground Dunes & Pool Oasis -->
+  <g id="layer-dunes-mid">
+    <path id="path-dune-mid"
+          d="M 0 830 Q 560 720, 1150 820 T 1920 780 L 1920 1080 L 0 1080 Z"
+          fill="url(#grad-dune-mid)" />
+    <!-- Bioluminescent Oasis Pool -->
+    <ellipse id="oasis-pool" cx="780" cy="880" rx="320" ry="42" fill="#0369A1" opacity="0.75" />
+    <ellipse id="oasis-pool-core" cx="780" cy="880" rx="220" ry="24" fill="#38BDF8" opacity="0.9" filter="url(#filter-palm-glow)" />
+  </g>
+
+  <!-- Layer 04: Central Focal Cyber-Palm -->
+  <g id="layer-cyber-palm">
+    <!-- Curved Sleek Carbon Trunk -->
+    <path id="palm-trunk"
+          d="M 720 890 C 730 760, 710 610, 780 440 C 795 442, 810 448, 805 455 C 740 620, 765 770, 760 890 Z"
+          fill="url(#grad-cyber-trunk)" />
+    <!-- Ground Root Anchors -->
+    <path id="palm-roots"
+          d="M 680 895 Q 730 885, 760 890 Q 790 895, 840 902 L 830 910 Q 760 900, 675 905 Z"
+          fill="#05070B" />
+
+    <!-- Luminous Energy Fronds -->
+    <g id="palm-canopy" filter="url(#filter-palm-glow)">
+      <!-- Left Frond Arch 1 -->
+      <path id="frond-left-1"
+            d="M 785 440 C 690 410, 560 450, 480 540 C 560 480, 690 460, 785 445 Z"
+            fill="url(#grad-frond-energy)" />
+      <!-- Left Frond Arch 2 -->
+      <path id="frond-left-2"
+            d="M 785 440 C 660 360, 520 380, 420 460 C 520 410, 660 395, 785 442 Z"
+            fill="url(#grad-frond-energy)" />
+      <!-- Top Frond Arch -->
+      <path id="frond-crest"
+            d="M 785 440 C 760 310, 830 220, 940 180 C 870 250, 820 330, 788 440 Z"
+            fill="url(#grad-frond-energy)" />
+      <!-- Right Frond Arch 1 -->
+      <path id="frond-right-1"
+            d="M 790 440 C 910 370, 1060 400, 1160 490 C 1050 430, 910 420, 790 445 Z"
+            fill="url(#grad-frond-energy)" />
+      <!-- Right Frond Arch 2 -->
+      <path id="frond-right-2"
+            d="M 790 440 C 940 450, 1080 530, 1140 640 C 1060 560, 930 495, 790 448 Z"
+            fill="url(#grad-frond-energy)" />
+    </g>
+  </g>
+
+  <!-- Layer 05: Foreground Cinematic Dunes -->
+  <g id="layer-dunes-foreground">
+    <path id="path-dune-near"
+          d="M 0 940 Q 640 860, 1280 960 T 1920 910 L 1920 1080 L 0 1080 Z"
+          fill="url(#grad-dune-near)" />
+    <path id="path-dune-ridge-near"
+          d="M 0 940 Q 640 860, 1280 960 T 1920 910"
+          fill="none"
+          stroke="#F43F5E"
+          stroke-width="2"
+          opacity="0.4" />
+  </g>
+</svg>

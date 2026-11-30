@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 360">
+  <defs>
+    <linearGradient id="diskGradient" x1="0%" y1="0%" x2="100%" y2="0%">
+      <!-- Doppler boosting: approaching side (left) is brighter and shifted cyan-white -->
+      <stop offset="0%" stop-color="#E0F7FA" stop-opacity="0.95" />
+      <stop offset="25%" stop-color="#00E5FF" stop-opacity="0.9" />
+      <stop offset="50%" stop-color="#FFB700" stop-opacity="0.85" />
+      <stop offset="85%" stop-color="#FF5500" stop-opacity="0.7" />
+      <stop offset="100%" stop-color="#B91C1C" stop-opacity="0.4" />
+    </linearGradient>
+
+    <filter id="diskBloom">
+      <feGaussianBlur stdDeviation="12" result="blur" />
+      <feMerge>
+        <feMergeNode in="blur" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+  </defs>
+
+  <!-- Outer Accretion Bands -->
+  <ellipse cx="450" cy="180" rx="420" ry="95" fill="none" stroke="url(#diskGradient)" stroke-width="18" filter="url(#diskBloom)" />
+  <ellipse cx="450" cy="180" rx="380" ry="85" fill="none" stroke="#FF8C00" stroke-width="12" opacity="0.8" />
+  <ellipse cx="450" cy="180" rx="320" ry="72" fill="none" stroke="#FFAA00" stroke-width="16" opacity="0.9" />
+  <ellipse cx="450" cy="180" rx="260" ry="58" fill="none" stroke="#FFF7ED" stroke-width="8" filter="url(#diskBloom)" />
+
+  <!-- Gravitational Lensing Upper Arc (Light bent over the black hole) -->
+  <path d="M 180 180 C 180 30 720 30 720 180" fill="none" stroke="url(#diskGradient)" stroke-width="24" filter="url(#diskBloom)" opacity="0.9" />
+  <path d="M 220 180 C 220 60 680 60 680 180" fill="none" stroke="#FFE4E6" stroke-width="8" filter="url(#diskBloom)" />
+</svg>

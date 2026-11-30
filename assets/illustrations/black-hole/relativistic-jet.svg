@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 800">
+  <defs>
+    <linearGradient id="jetGradientTop" x1="50%" y1="100%" x2="50%" y2="0%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.95" />
+      <stop offset="20%" stop-color="#00E5FF" stop-opacity="0.9" />
+      <stop offset="60%" stop-color="#0284C7" stop-opacity="0.6" />
+      <stop offset="100%" stop-color="#0369A1" stop-opacity="0" />
+    </linearGradient>
+
+    <linearGradient id="jetGradientBottom" x1="50%" y1="0%" x2="50%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.95" />
+      <stop offset="20%" stop-color="#00E5FF" stop-opacity="0.9" />
+      <stop offset="60%" stop-color="#0284C7" stop-opacity="0.6" />
+      <stop offset="100%" stop-color="#0369A1" stop-opacity="0" />
+    </linearGradient>
+
+    <filter id="jetGlow">
+      <feGaussianBlur stdDeviation="10" result="blur" />
+      <feMerge>
+        <feMergeNode in="blur" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+  </defs>
+
+  <!-- North Relativistic Jet -->
+  <polygon points="96,380 104,380 135,20 65,20" fill="url(#jetGradientTop)" filter="url(#jetGlow)" />
+  <line x1="100" y1="380" x2="100" y2="20" stroke="#FFFFFF" stroke-width="4" filter="url(#jetGlow)" />
+
+  <!-- South Relativistic Jet -->
+  <polygon points="96,420 104,420 135,780 65,780" fill="url(#jetGradientBottom)" filter="url(#jetGlow)" />
+  <line x1="100" y1="420" x2="100" y2="780" stroke="#FFFFFF" stroke-width="4" filter="url(#jetGlow)" />
+</svg>

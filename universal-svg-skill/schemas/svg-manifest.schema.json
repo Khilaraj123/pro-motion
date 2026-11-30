@@ -1,0 +1,96 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "SVGManifest",
+  "description": "Metadata manifest detailing technical properties, layer structure, and validation metrics of delivered SVG assets.",
+  "type": "object",
+  "required": ["asset_id", "title", "version", "schema_version", "dimensions", "layers", "validation_status"],
+  "properties": {
+    "asset_id": { "type": "string" },
+    "title": { "type": "string" },
+    "version": { "type": "string", "pattern": "^\\d+\\.\\d+\\.\\d+$" },
+    "schema_version": { "type": "string", "default": "1.0.0" },
+    "author": { "type": "string" },
+    "created_at": { "type": "string", "format": "date-time" },
+    "dimensions": {
+      "type": "object",
+      "required": ["viewbox", "width", "height"],
+      "properties": {
+        "viewbox": { "type": "string", "pattern": "^-?\\d+(\\.\\d+)?\\s+-?\\d+(\\.\\d+)?\\s+\\d+(\\.\\d+)?\\s+\\d+(\\.\\d+)?$" },
+        "width": { "type": ["number", "string"] },
+        "height": { "type": ["number", "string"] },
+        "aspect_ratio": { "type": "string" }
+      }
+    },
+    "layers": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["index", "id", "label"],
+        "properties": {
+          "index": { "type": "integer" },
+          "id": { "type": "string" },
+          "label": { "type": "string" },
+          "element_count": { "type": "integer" },
+          "has_pivot": { "type": "boolean" },
+          "pivot": {
+            "type": "object",
+            "properties": {
+              "x": { "type": "number" },
+              "y": { "type": "number" }
+            }
+          }
+        }
+      }
+    },
+    "color_tokens": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["name", "value", "role"],
+        "properties": {
+          "name": { "type": "string" },
+          "value": { "type": "string" },
+          "role": { "type": "string" }
+        }
+      }
+    },
+    "effects": {
+      "type": "object",
+      "properties": {
+        "gradients_count": { "type": "integer" },
+        "filters_count": { "type": "integer" },
+        "clip_paths_count": { "type": "integer" },
+        "masks_count": { "type": "integer" }
+      }
+    },
+    "validation_status": {
+      "type": "object",
+      "required": ["level_4_passed", "xml_valid", "ids_unique", "references_valid", "bounds_valid"],
+      "properties": {
+        "level_4_passed": { "type": "boolean" },
+        "xml_valid": { "type": "boolean" },
+        "ids_unique": { "type": "boolean" },
+        "references_valid": { "type": "boolean" },
+        "bounds_valid": { "type": "boolean" },
+        "visual_qa_passed": { "type": "boolean" },
+        "inspected_preview_file": { "type": "string" },
+        "known_limitations": {
+          "type": "array",
+          "items": { "type": "string" }
+        }
+      }
+    },
+    "export_artifacts": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["format", "path"],
+        "properties": {
+          "format": { "type": "string", "enum": ["svg", "png", "webp", "pdf", "json"] },
+          "resolution": { "type": "string" },
+          "path": { "type": "string" }
+        }
+      }
+    }
+  }
+}

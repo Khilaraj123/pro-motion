@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400">
+  <defs>
+    <!-- Photon Ring Glow -->
+    <filter id="photonGlow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="8" result="blur1" />
+      <feGaussianBlur stdDeviation="24" result="blur2" />
+      <feMerge>
+        <feMergeNode in="blur2" />
+        <feMergeNode in="blur1" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+
+    <radialGradient id="shadowGradient" cx="50%" cy="50%" r="50%">
+      <stop offset="70%" stop-color="#000000" />
+      <stop offset="90%" stop-color="#08080C" />
+      <stop offset="100%" stop-color="#FF6B00" stop-opacity="0.8" />
+    </radialGradient>
+  </defs>
+
+  <!-- Relativistic Photon Sphere Ring -->
+  <circle cx="200" cy="200" r="128" fill="none" stroke="#FFB700" stroke-width="4" filter="url(#photonGlow)" />
+  <circle cx="200" cy="200" r="122" fill="none" stroke="#00E5FF" stroke-width="2" opacity="0.9" />
+
+  <!-- The Event Horizon Shadow (Pure Black) -->
+  <circle cx="200" cy="200" r="118" fill="url(#shadowGradient)" />
+</svg>

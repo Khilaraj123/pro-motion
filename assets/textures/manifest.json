@@ -1,0 +1,56 @@
+{
+  "version": "1.0.0",
+  "category": "2d-textures",
+  "textures": [
+    {
+      "id": "blueprint-grid",
+      "name": "Architectural Blueprint Grid",
+      "filename": "blueprint-grid.svg",
+      "format": "svg",
+      "type": "pattern",
+      "tileable": true,
+      "purpose": "Technical background grids and architectural schematics",
+      "dimensions": "100x100"
+    },
+    {
+      "id": "dot-matrix",
+      "name": "Precision Dot Matrix",
+      "filename": "dot-matrix.svg",
+      "format": "svg",
+      "type": "pattern",
+      "tileable": true,
+      "purpose": "Subtle UI background dots and telemetry backdrops",
+      "dimensions": "40x40"
+    },
+    {
+      "id": "scanlines",
+      "name": "CRT Terminal Scanlines",
+      "filename": "scanlines.svg",
+      "format": "svg",
+      "type": "overlay",
+      "tileable": true,
+      "purpose": "Retro CRT monitors, CLI terminal windows, and HUDs",
+      "dimensions": "4x4"
+    },
+    {
+      "id": "vignette",
+      "name": "Cinematic Radial Vignette",
+      "filename": "vignette.svg",
+      "format": "svg",
+      "type": "overlay",
+      "tileable": false,
+      "purpose": "Focus attention on viewport center and darken perimeter",
+      "dimensions": "1920x1080"
+    },
+    {
+      "id": "film-noise",
+      "name": "Monochrome Film Noise",
+      "filename": "film-noise.svg",
+      "format": "svg",
+      "type": "noise",
+      "tileable": true,
+      "purpose": "Analog tactile film grain and anti-banding dither",
+      "dimensions": "500x500"
+    }
+  ]
+}

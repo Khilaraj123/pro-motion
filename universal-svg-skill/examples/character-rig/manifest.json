@@ -1,0 +1,53 @@
+{
+  "asset_id": "example-character-rig-gurkha-arashi",
+  "title": "Gurkha Arashi 2D Cutout Martial Character Rig",
+  "version": "2.0.0",
+  "schema_version": "1.0.0",
+  "author": "Universal SVG Studio",
+  "dimensions": {
+    "viewbox": "0 0 1024 1024",
+    "width": 1024,
+    "height": 1024,
+    "aspect_ratio": "1:1"
+  },
+  "layers": [
+    { "index": 0, "id": "layer-00-ground", "label": "00_Ground_Shadow", "element_count": 2, "has_pivot": true, "pivot": { "x": 512, "y": 940 } },
+    { "index": 1, "id": "layer-01-scarf-back", "label": "01_Scarf_Back", "element_count": 2, "has_pivot": true, "pivot": { "x": 480, "y": 240 } },
+    { "index": 2, "id": "layer-02-back-weapon", "label": "02_Back_Weapon", "element_count": 2, "has_pivot": false },
+    { "index": 3, "id": "layer-03-far-arm", "label": "03_Far_Arm_Left", "element_count": 3, "has_pivot": true, "pivot": { "x": 470, "y": 255 } },
+    { "index": 4, "id": "layer-04-far-leg", "label": "04_Far_Leg_Left", "element_count": 5, "has_pivot": true, "pivot": { "x": 475, "y": 470 } },
+    { "index": 5, "id": "layer-05-torso", "label": "05_Torso", "element_count": 4, "has_pivot": true, "pivot": { "x": 512, "y": 440 } },
+    { "index": 6, "id": "layer-06-kachhad", "label": "06_Kachhad_Skirt", "element_count": 5, "has_pivot": false },
+    { "index": 7, "id": "layer-07-near-leg", "label": "07_Near_Leg_Right", "element_count": 8, "has_pivot": true, "pivot": { "x": 540, "y": 470 } },
+    { "index": 8, "id": "layer-08-head", "label": "08_Head", "element_count": 5, "has_pivot": true, "pivot": { "x": 512, "y": 240 } },
+    { "index": 9, "id": "layer-09-scarf-collar", "label": "09_Scarf_Collar", "element_count": 1, "has_pivot": false },
+    { "index": 10, "id": "layer-10-near-arm", "label": "10_Near_Arm_Right", "element_count": 10, "has_pivot": true, "pivot": { "x": 535, "y": 245 } }
+  ],
+  "color_tokens": [
+    { "name": "obsidian_silhouette", "value": "#000000", "role": "Primary character silhouette" },
+    { "name": "electric_rim_blue", "value": "#85A3FC", "role": "Key rim lighting (45° top-right)" },
+    { "name": "cyan_emissive_glow", "value": "#5CE1E6", "role": "Blade aura & glowing eye slits" },
+    { "name": "himalayan_crimson", "value": "#A8242E", "role": "Billowing scarf and ties" },
+    { "name": "leather_straps", "value": "#351E1A", "role": "Shin gaiter criss-cross wraps" }
+  ],
+  "effects": {
+    "gradients_count": 3,
+    "filters_count": 1,
+    "clip_paths_count": 0,
+    "masks_count": 0
+  },
+  "validation_status": {
+    "level_4_passed": true,
+    "xml_valid": true,
+    "ids_unique": true,
+    "references_valid": true,
+    "bounds_valid": true,
+    "visual_qa_passed": true,
+    "inspected_preview_file": "gurkha-arashi.png",
+    "known_limitations": []
+  },
+  "export_artifacts": [
+    { "format": "svg", "path": "gurkha-arashi.svg" },
+    { "format": "json", "path": "rig.json" }
+  ]
+}

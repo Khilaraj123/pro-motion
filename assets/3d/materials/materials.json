@@ -1,0 +1,87 @@
+{
+  "version": "1.0.0",
+  "category": "3d-pbr-materials",
+  "materials": {
+    "titaniumGrade5": {
+      "name": "Aerospace Grade 5 Titanium (Ti-6Al-4V)",
+      "color": "#CBD5E1",
+      "metalness": 0.95,
+      "roughness": 0.15,
+      "clearcoat": 0.2,
+      "clearcoatRoughness": 0.1,
+      "description": "High-tensile CNC machined titanium for premium tech hardware and enclosures"
+    },
+    "matteGraphite": {
+      "name": "Matte Architectural Graphite",
+      "color": "#1E293B",
+      "metalness": 0.2,
+      "roughness": 0.7,
+      "description": "Low-sheen polymer and chassis casing for datacenters and server racks"
+    },
+    "frostedGlass": {
+      "name": "Frosted Borosilicate Glass",
+      "color": "#E0F2FE",
+      "metalness": 0.05,
+      "roughness": 0.2,
+      "transmission": 0.92,
+      "ior": 1.52,
+      "thickness": 0.5,
+      "description": "Translucent refractive glass for optical prisms and futuristic enclosures"
+    },
+    "siliconDie": {
+      "name": "Monolithic Silicon Compute Die",
+      "color": "#0F172A",
+      "metalness": 0.85,
+      "roughness": 0.2,
+      "emissive": "#00ADD8",
+      "emissiveIntensity": 0.35,
+      "description": "Semiconductor silicon core with active logic luminescence"
+    },
+    "pcbSubstrate": {
+      "name": "FR-4 Multi-Layer PCB Substrate",
+      "color": "#047857",
+      "metalness": 0.1,
+      "roughness": 0.6,
+      "description": "Woven fiberglass reinforced epoxy resin motherboard substrate"
+    },
+    "goldContact": {
+      "name": "Electroplated 24K Gold Contacts",
+      "color": "#F59E0B",
+      "metalness": 0.98,
+      "roughness": 0.1,
+      "description": "Corrosion-resistant Pin Grid Array (PGA) interconnect pins"
+    },
+    "cyberEmissive": {
+      "name": "High-Luminance Status Cyan",
+      "color": "#00ADD8",
+      "metalness": 0.0,
+      "roughness": 0.2,
+      "emissive": "#00ADD8",
+      "emissiveIntensity": 1.5,
+      "description": "Blinking telemetry indicator and fiber optic data pulse"
+    },
+    "deepSpaceVoid": {
+      "name": "Deep Cosmic Void Velvet",
+      "color": "#020204",
+      "metalness": 0.0,
+      "roughness": 1.0,
+      "description": "Near-total photon absorption for celestial backdrops and event horizons"
+    },
+    "solarAccretion": {
+      "name": "Relativistic Accretion Plasma",
+      "color": "#FF6B00",
+      "metalness": 0.1,
+      "roughness": 0.3,
+      "emissive": "#FFB700",
+      "emissiveIntensity": 2.2,
+      "description": "High-temperature relativistic swirling plasma surrounding supermassive cores"
+    },
+    "anodizedAluminum": {
+      "name": "Bead-Blasted Anodized Aluminum",
+      "color": "#64748B",
+      "metalness": 0.88,
+      "roughness": 0.32,
+      "description": "Sleek satin metallic finish for unibody laptops and consumer electronics"
+    }
+  }
+}

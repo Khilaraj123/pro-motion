@@ -1,0 +1,178 @@
+<svg xmlns="http://www.w3.org/2000/svg"
+     xmlns:xlink="http://www.w3.org/1999/xlink"
+     viewBox="0 0 1200 800"
+     width="100%"
+     height="100%"
+     version="1.1"
+     id="diagram-cloud-architecture"
+     role="img"
+     aria-labelledby="diag-title diag-desc">
+  <title id="diag-title">High-Availability Cloud Microservices Architecture</title>
+  <desc id="diag-desc">Architecture diagram showing incoming traffic traversing Edge CDN, API Gateway, Microservice Clusters, and Distributed Database Storage.</desc>
+
+  <defs id="defs-diagram">
+    <!-- Reusable Arrow Marker -->
+    <marker id="arrow-cyan" viewBox="0 0 10 10" refX="8" refY="5"
+            markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 9 5 L 0 9 Z" fill="#38BDF8" />
+    </marker>
+    <marker id="dot-blue" viewBox="0 0 8 8" refX="4" refY="4"
+            markerWidth="4" markerHeight="4">
+      <circle cx="4" cy="4" r="3" fill="#818CF8" />
+    </marker>
+
+    <!-- Card Background Gradient -->
+    <linearGradient id="grad-card-bg" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#1E293B" />
+      <stop offset="100%" stop-color="#0F172A" />
+    </linearGradient>
+
+    <!-- Glowing Accent Gradient -->
+    <linearGradient id="grad-accent-border" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38BDF8" />
+      <stop offset="100%" stop-color="#818CF8" />
+    </linearGradient>
+
+    <!-- Drop Shadow Filter for Cards (SVG 1.1 Universal Safe) -->
+    <filter id="shadow-card" x="-20%" y="-20%" width="140%" height="150%">
+      <feGaussianBlur in="SourceAlpha" stdDeviation="6" result="blur" />
+      <feOffset in="blur" dx="0" dy="8" result="offset" />
+      <feComponentTransfer in="offset" result="shadow">
+        <feFuncA type="linear" slope="0.45" />
+      </feComponentTransfer>
+      <feMerge>
+        <feMergeNode in="shadow" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+  </defs>
+
+  <!-- Background Canvas -->
+  <rect id="canvas-bg" width="1200" height="800" fill="#0B0F19" />
+
+  <!-- Background Technical Grid Lines -->
+  <g id="layer-grid" opacity="0.08" stroke="#94A3B8" stroke-width="1">
+    <line x1="0" y1="200" x2="1200" y2="200" />
+    <line x1="0" y1="400" x2="1200" y2="400" />
+    <line x1="0" y1="600" x2="1200" y2="600" />
+    <line x1="300" y1="0" x2="300" y2="800" />
+    <line x1="600" y1="0" x2="600" y2="800" />
+    <line x1="900" y1="0" x2="900" y2="800" />
+  </g>
+
+  <!-- Header Banner -->
+  <g id="layer-header">
+    <text x="60" y="70" font-family="system-ui, sans-serif" font-size="26" font-weight="700" fill="#F8FAFC" letter-spacing="0.5">
+      SYSTEM ARCHITECTURE <tspan fill="#38BDF8">| GLOBAL CLOUD MESH</tspan>
+    </text>
+    <text x="60" y="100" font-family="system-ui, sans-serif" font-size="14" fill="#94A3B8">
+      Zero-trust ingress routing, resilient microservices &amp; geo-replicated data tier.
+    </text>
+  </g>
+
+  <!-- Node 1: Edge CDN & WAF -->
+  <g id="node-edge-cdn" transform="translate(60, 260)" filter="url(#shadow-card)">
+    <rect width="220" height="280" rx="12" fill="url(#grad-card-bg)" stroke="#334155" stroke-width="1.5" />
+    <rect width="220" height="4" rx="2" fill="#38BDF8" />
+    <text x="24" y="45" font-family="system-ui, sans-serif" font-size="18" font-weight="600" fill="#FFFFFF">Edge Ingress</text>
+    <text x="24" y="72" font-family="system-ui, sans-serif" font-size="13" fill="#94A3B8">Global Anycast CDN</text>
+
+    <!-- Sub-badge -->
+    <rect x="24" y="95" width="172" height="36" rx="6" fill="#1E293B" stroke="#475569" stroke-width="1" />
+    <text x="36" y="118" font-family="system-ui, sans-serif" font-size="12" fill="#38BDF8">TLS 1.3 Termination</text>
+
+    <!-- Sub-badge 2 -->
+    <rect x="24" y="145" width="172" height="36" rx="6" fill="#1E293B" stroke="#475569" stroke-width="1" />
+    <text x="36" y="168" font-family="system-ui, sans-serif" font-size="12" fill="#38BDF8">DDoS / WAF Shield</text>
+
+    <!-- Metric Pill -->
+    <rect x="24" y="215" width="172" height="38" rx="6" fill="#0F172A" />
+    <text x="36" y="239" font-family="system-ui, sans-serif" font-size="12" fill="#10B981" font-weight="600">&#x2714; 12ms Avg Latency</text>
+  </g>
+
+  <!-- Connecting Path 1 -> 2 -->
+  <path id="connector-edge-to-gateway"
+        d="M 280 400 H 380"
+        fill="none" stroke="#38BDF8" stroke-width="2"
+        marker-start="url(#dot-blue)" marker-end="url(#arrow-cyan)" />
+
+  <!-- Node 2: API Gateway & Envoy Proxy -->
+  <g id="node-api-gateway" transform="translate(380, 260)">
+    <rect width="220" height="280" rx="12" fill="url(#grad-card-bg)" stroke="url(#grad-accent-border)" stroke-width="2" />
+    <text x="24" y="45" font-family="system-ui, sans-serif" font-size="18" font-weight="600" fill="#FFFFFF">API Gateway</text>
+    <text x="24" y="72" font-family="system-ui, sans-serif" font-size="13" fill="#94A3B8">Envoy Service Proxy</text>
+
+    <rect x="24" y="95" width="172" height="36" rx="6" fill="#1E293B" stroke="#475569" stroke-width="1" />
+    <text x="36" y="118" font-family="system-ui, sans-serif" font-size="12" fill="#F8FAFC">JWT Auth Validation</text>
+
+    <rect x="24" y="145" width="172" height="36" rx="6" fill="#1E293B" stroke="#475569" stroke-width="1" />
+    <text x="36" y="168" font-family="system-ui, sans-serif" font-size="12" fill="#F8FAFC">Rate Limiting (Token)</text>
+
+    <rect x="24" y="215" width="172" height="38" rx="6" fill="#0F172A" />
+    <text x="36" y="239" font-family="system-ui, sans-serif" font-size="12" fill="#38BDF8" font-weight="600">&#x25C9; 2.4M Req / Min</text>
+  </g>
+
+  <!-- Connectors Gateway -> Services -->
+  <path id="connector-gw-to-svc1"
+        d="M 600 340 H 680"
+        fill="none" stroke="#38BDF8" stroke-width="2"
+        marker-end="url(#arrow-cyan)" />
+  <path id="connector-gw-to-svc2"
+        d="M 600 400 H 680"
+        fill="none" stroke="#38BDF8" stroke-width="2"
+        marker-end="url(#arrow-cyan)" />
+  <path id="connector-gw-to-svc3"
+        d="M 600 460 H 680"
+        fill="none" stroke="#38BDF8" stroke-width="2"
+        marker-end="url(#arrow-cyan)" />
+
+  <!-- Node 3: Microservices Cluster -->
+  <g id="node-microservices" transform="translate(680, 220)">
+    <rect width="200" height="360" rx="12" fill="url(#grad-card-bg)" stroke="#334155" stroke-width="1.5" />
+    <rect width="200" height="4" rx="2" fill="#818CF8" />
+    <text x="20" y="40" font-family="system-ui, sans-serif" font-size="18" font-weight="600" fill="#FFFFFF">Services Mesh</text>
+    <text x="20" y="65" font-family="system-ui, sans-serif" font-size="13" fill="#94A3B8">K8s Pod Cluster</text>
+
+    <!-- Pod 1 -->
+    <rect x="20" y="90" width="160" height="65" rx="6" fill="#1E293B" stroke="#475569" stroke-width="1" />
+    <text x="32" y="118" font-family="system-ui, sans-serif" font-size="13" font-weight="600" fill="#E2E8F0">Auth Service</text>
+    <text x="32" y="138" font-family="system-ui, sans-serif" font-size="11" fill="#10B981">&#x25CF; Healthy (4 Pods)</text>
+
+    <!-- Pod 2 -->
+    <rect x="20" y="170" width="160" height="65" rx="6" fill="#1E293B" stroke="#475569" stroke-width="1" />
+    <text x="32" y="198" font-family="system-ui, sans-serif" font-size="13" font-weight="600" fill="#E2E8F0">Order Engine</text>
+    <text x="32" y="218" font-family="system-ui, sans-serif" font-size="11" fill="#10B981">&#x25CF; Healthy (8 Pods)</text>
+
+    <!-- Pod 3 -->
+    <rect x="20" y="250" width="160" height="65" rx="6" fill="#1E293B" stroke="#475569" stroke-width="1" />
+    <text x="32" y="278" font-family="system-ui, sans-serif" font-size="13" font-weight="600" fill="#E2E8F0">Telemetry Event</text>
+    <text x="32" y="298" font-family="system-ui, sans-serif" font-size="11" fill="#10B981">&#x25CF; Healthy (2 Pods)</text>
+  </g>
+
+  <!-- Connectors Services -> DB -->
+  <path id="connector-svc-to-db"
+        d="M 880 400 H 960"
+        fill="none" stroke="#38BDF8" stroke-width="2"
+        marker-start="url(#dot-blue)" marker-end="url(#arrow-cyan)" />
+
+  <!-- Node 4: Distributed Database & Cache -->
+  <g id="node-database" transform="translate(960, 260)">
+    <rect width="180" height="280" rx="12" fill="url(#grad-card-bg)" stroke="#334155" stroke-width="1.5" />
+    <rect width="180" height="4" rx="2" fill="#10B981" />
+    <text x="20" y="45" font-family="system-ui, sans-serif" font-size="18" font-weight="600" fill="#FFFFFF">Data Tier</text>
+    <text x="20" y="72" font-family="system-ui, sans-serif" font-size="13" fill="#94A3B8">Replicated Cluster</text>
+
+    <!-- Redis Cache -->
+    <rect x="18" y="95" width="144" height="48" rx="6" fill="#1E293B" stroke="#475569" stroke-width="1" />
+    <text x="28" y="120" font-family="system-ui, sans-serif" font-size="12" font-weight="600" fill="#F43F5E">Redis In-Memory</text>
+    <text x="28" y="136" font-family="system-ui, sans-serif" font-size="10" fill="#94A3B8">Sub-millisecond read</text>
+
+    <!-- Primary SQL -->
+    <rect x="18" y="155" width="144" height="48" rx="6" fill="#1E293B" stroke="#475569" stroke-width="1" />
+    <text x="28" y="180" font-family="system-ui, sans-serif" font-size="12" font-weight="600" fill="#38BDF8">PostgreSQL Primary</text>
+    <text x="28" y="196" font-family="system-ui, sans-serif" font-size="10" fill="#94A3B8">Multi-AZ Active/Standby</text>
+
+    <rect x="18" y="215" width="144" height="38" rx="6" fill="#0F172A" />
+    <text x="26" y="239" font-family="system-ui, sans-serif" font-size="11" fill="#10B981" font-weight="600">&#x2714; 99.999% Uptime</text>
+  </g>
+</svg>

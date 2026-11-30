@@ -1,0 +1,123 @@
+{
+  "character": "Gurkha Arashi",
+  "version": "2.0.0",
+  "viewBox": { "width": 1024, "height": 1024 },
+  "canvas_standards": {
+    "ground_plane_y": 934,
+    "head_crest_y": 75,
+    "belt_line_y": 440
+  },
+  "skeletal_hierarchy": {
+    "root": {
+      "name": "bone_root",
+      "pivot": [512, 940],
+      "layer": "00_Ground_Shadow",
+      "children": {
+        "pelvis": {
+          "name": "bone_pelvis",
+          "pivot": [512, 440],
+          "layer": "05_Torso",
+          "children": {
+            "kachhad_skirt": {
+              "name": "slot_skirt",
+              "pivot": [512, 445],
+              "layer": "06_Kachhad_Skirt"
+            },
+            "leg_l_far": {
+              "name": "bone_leg_l_thigh",
+              "pivot": [475, 470],
+              "layer": "04_Far_Leg_Left",
+              "overlap_cap_radius": 26,
+              "children": {
+                "shin_l_far": {
+                  "name": "bone_leg_l_shin",
+                  "pivot": [452, 680],
+                  "overlap_cap_radius": 22,
+                  "children": {
+                    "boot_l_far": {
+                      "name": "bone_leg_l_boot",
+                      "pivot": [420, 920],
+                      "overlap_cap_radius": 16
+                    }
+                  }
+                }
+              }
+            },
+            "leg_r_near": {
+              "name": "bone_leg_r_thigh",
+              "pivot": [540, 470],
+              "layer": "07_Near_Leg_Right",
+              "overlap_cap_radius": 28,
+              "children": {
+                "shin_r_near": {
+                  "name": "bone_leg_r_shin",
+                  "pivot": [605, 685],
+                  "overlap_cap_radius": 24,
+                  "children": {
+                    "boot_r_near": {
+                      "name": "bone_leg_r_boot",
+                      "pivot": [610, 915],
+                      "overlap_cap_radius": 18
+                    }
+                  }
+                }
+              }
+            },
+            "torso_chest": {
+              "name": "bone_torso",
+              "pivot": [512, 380],
+              "layer": "05_Torso",
+              "children": {
+                "neck_head": {
+                  "name": "bone_head",
+                  "pivot": [512, 240],
+                  "layer": "08_Head",
+                  "children": {
+                    "scarf_tails": {
+                      "name": "bone_scarf",
+                      "pivot": [480, 240],
+                      "layer": "01_Scarf_Back"
+                    }
+                  }
+                },
+                "arm_l_far": {
+                  "name": "bone_arm_l_upper",
+                  "pivot": [470, 255],
+                  "layer": "03_Far_Arm_Left",
+                  "overlap_cap_radius": 24,
+                  "children": {
+                    "forearm_l_far": {
+                      "name": "bone_arm_l_forearm",
+                      "pivot": [410, 380],
+                      "overlap_cap_radius": 18
+                    }
+                  }
+                },
+                "arm_r_near": {
+                  "name": "bone_arm_r_upper",
+                  "pivot": [535, 245],
+                  "layer": "10_Near_Arm_Right",
+                  "overlap_cap_radius": 26,
+                  "children": {
+                    "forearm_r_near": {
+                      "name": "bone_arm_r_forearm",
+                      "pivot": [608, 402],
+                      "overlap_cap_radius": 21,
+                      "children": {
+                        "weapon_slot": {
+                          "name": "slot_weapon_kukri",
+                          "pivot": [685, 465],
+                          "rotation_offset_deg": -15
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

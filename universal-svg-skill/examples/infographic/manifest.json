@@ -1,0 +1,47 @@
+{
+  "asset_id": "example-infographic-cloud-architecture",
+  "title": "High-Availability Cloud Microservices Architecture",
+  "version": "1.0.0",
+  "schema_version": "1.0.0",
+  "author": "Universal SVG Studio",
+  "dimensions": {
+    "viewbox": "0 0 1200 800",
+    "width": 1200,
+    "height": 800,
+    "aspect_ratio": "3:2"
+  },
+  "layers": [
+    { "index": 0, "id": "canvas-bg", "label": "Canvas Backdrop", "element_count": 1, "has_pivot": false },
+    { "index": 1, "id": "layer-grid", "label": "Technical Grid Lines", "element_count": 6, "has_pivot": false },
+    { "index": 2, "id": "layer-header", "label": "Header Banner", "element_count": 2, "has_pivot": false },
+    { "index": 3, "id": "node-edge-cdn", "label": "Edge CDN Ingress Node", "element_count": 7, "has_pivot": false },
+    { "index": 4, "id": "node-api-gateway", "label": "API Gateway Node", "element_count": 7, "has_pivot": false },
+    { "index": 5, "id": "node-microservices", "label": "Microservices Mesh Cluster", "element_count": 9, "has_pivot": false },
+    { "index": 6, "id": "node-database", "label": "Distributed Data Tier", "element_count": 7, "has_pivot": false }
+  ],
+  "color_tokens": [
+    { "name": "bg_dark", "value": "#0B0F19", "role": "Canvas background" },
+    { "name": "card_bg", "value": "#1E293B", "role": "Node card fill" },
+    { "name": "accent_cyan", "value": "#38BDF8", "role": "Data flow connector & title" },
+    { "name": "status_emerald", "value": "#10B981", "role": "Healthy status metrics" }
+  ],
+  "effects": {
+    "gradients_count": 2,
+    "filters_count": 1,
+    "clip_paths_count": 0,
+    "masks_count": 0
+  },
+  "validation_status": {
+    "level_4_passed": true,
+    "xml_valid": true,
+    "ids_unique": true,
+    "references_valid": true,
+    "bounds_valid": true,
+    "visual_qa_passed": true,
+    "inspected_preview_file": "cloud-architecture.png",
+    "known_limitations": []
+  },
+  "export_artifacts": [
+    { "format": "svg", "path": "cloud-architecture.svg" }
+  ]
+}
