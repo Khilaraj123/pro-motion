@@ -1,0 +1,44 @@
+{
+  "id": "astro-scout",
+  "name": "astro-scout",
+  "style": "cartoon",
+  "sourceSvg": "source/astro-scout.svg",
+  "rigFile": "rig/rig.json",
+  "viewBox": {
+    "width": 240,
+    "height": 380
+  },
+  "coordinateSystem": "svg-top-left-px",
+  "parts": {
+    "rightUpperLeg": "parts/rightUpperLeg.svg",
+    "rightLowerLeg": "parts/rightLowerLeg.svg",
+    "rightUpperArm": "parts/rightUpperArm.svg",
+    "rightLowerArm": "parts/rightLowerArm.svg",
+    "torso": "parts/torso.svg",
+    "head": "parts/head.svg",
+    "hair": "parts/hair.svg",
+    "eyes": "parts/eyes.svg",
+    "eyebrows": "parts/eyebrows.svg",
+    "mouth": "parts/mouth.svg",
+    "leftUpperLeg": "parts/leftUpperLeg.svg",
+    "leftLowerLeg": "parts/leftLowerLeg.svg",
+    "leftUpperArm": "parts/leftUpperArm.svg",
+    "leftLowerArm": "parts/leftLowerArm.svg"
+  },
+  "supportedExpressions": [
+    "neutral",
+    "happy",
+    "sad",
+    "angry",
+    "surprised",
+    "confused"
+  ],
+  "supportedClips": [
+    "idle",
+    "walk",
+    "wave",
+    "talk",
+    "jump"
+  ],
+  "license": "Custom / Pro-Motion"
+}

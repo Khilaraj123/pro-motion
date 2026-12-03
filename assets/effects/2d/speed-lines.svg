@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080">
+  <g stroke="#38BDF8" stroke-width="3" stroke-linecap="round" opacity="0.45">
+    <line x1="60" y1="180" x2="380" y2="180"/>
+    <line x1="120" y1="260" x2="520" y2="260"/>
+    <line x1="40" y1="780" x2="460" y2="780"/>
+    <line x1="1460" y1="220" x2="1880" y2="220"/>
+    <line x1="1380" y1="840" x2="1840" y2="840"/>
+  </g>
+</svg>

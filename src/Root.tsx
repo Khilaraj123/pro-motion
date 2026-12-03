@@ -16,6 +16,15 @@ import {
   ExplodedCpuExample,
 } from '../examples/3d';
 import { HybridSpaceExample } from '../examples/hybrid';
+import {
+  CartoonParkExample,
+  AnimeActionExample,
+  ParallaxCityWalkExample,
+  CharacterIn3DCityExample,
+  Mascot3DProductExample,
+  MultiSceneContinuityExample,
+  ImportedSVGRigExample,
+} from '../examples/character';
 
 export const RemotionRoot: React.FC = () => {
   return (
@@ -122,6 +131,67 @@ export const RemotionRoot: React.FC = () => {
       <Composition
         id="HybridSpace"
         component={HybridSpaceExample}
+        durationInFrames={300}
+        fps={30}
+        width={1920}
+        height={1080}
+      />
+
+      {/* ================================================================== */}
+      {/* Character Animation, Rigging & Hybrid 2D/3D Compositions           */}
+      {/* ================================================================== */}
+
+      <Composition
+        id="CartoonParkDemo"
+        component={CartoonParkExample}
+        durationInFrames={300}
+        fps={30}
+        width={1920}
+        height={1080}
+      />
+      <Composition
+        id="AnimeActionDemo"
+        component={AnimeActionExample}
+        durationInFrames={300}
+        fps={30}
+        width={1920}
+        height={1080}
+      />
+      <Composition
+        id="ParallaxCityWalkDemo"
+        component={ParallaxCityWalkExample}
+        durationInFrames={300}
+        fps={30}
+        width={1920}
+        height={1080}
+      />
+      <Composition
+        id="CharacterIn3DCityDemo"
+        component={CharacterIn3DCityExample}
+        durationInFrames={300}
+        fps={30}
+        width={1920}
+        height={1080}
+      />
+      <Composition
+        id="Mascot3DProductDemo"
+        component={Mascot3DProductExample}
+        durationInFrames={300}
+        fps={30}
+        width={1920}
+        height={1080}
+      />
+      <Composition
+        id="MultiSceneContinuityDemo"
+        component={MultiSceneContinuityExample}
+        durationInFrames={360}
+        fps={30}
+        width={1920}
+        height={1080}
+      />
+      <Composition
+        id="ImportedSVGRigDemo"
+        component={ImportedSVGRigExample}
         durationInFrames={300}
         fps={30}
         width={1920}

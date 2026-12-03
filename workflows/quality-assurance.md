@@ -38,3 +38,19 @@ If a scene feels sluggish or chaotic during playback:
 1. **If Sluggish**: Reduce entrance durations by 20% (increase spring stiffness from 120 to 180).
 2. **If Chaotic**: Increase stagger delays between child elements and dim background decorative layers.
 3. **If Disjointed**: Add a shared visual anchor or persistent camera move connecting the two scenes.
+
+---
+
+## 3. Structured Creative Critique (Mandatory Frame & Playback Inspection)
+
+> [!IMPORTANT]
+> Never rely solely on TypeScript compilation or code inspection. Always render preview frames (`scripts/generate-preview.js`) and inspect playback before approving output.
+
+Use `buildCritiqueReport()` and `formatCritiqueMarkdown()` from `runtime/creative/critique.ts` to audit all **5 dimensions**:
+1. **Visual Design**: Balanced composition, clear hierarchy, readable typography, harmonious colors (no unrequested purple), consistent `CreativeProfile`.
+2. **Animation**: Appropriate timing & spacing, natural easing, anticipation/follow-through where needed, expressive characters, mechanical believability, no unnecessary busyness.
+3. **Cinematography**: Motivated camera movement, intent-driven framing, clear attention direction, coherent transitions, maintained continuity.
+4. **Sound**: ±2 frame SFX sync, clear dialogue/VO, balanced/ducked music, no excessive SFX spam, intentional use of silence.
+5. **Storytelling**: Clear message, every shot contributes, appropriate pacing.
+
+Log every issue with `dimension`, `severity` (`critical` | `major` | `minor`), `explanation`, `suggestedCorrection`, and `automatable` (`true` | `false`).

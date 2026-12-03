@@ -31,6 +31,31 @@ export * from './effects/ChromaticAberration';
 // Illustration-Driven Motion Components
 export * from './illustration';
 
-// 3D Runtime & Hybrid Components
+// 3D Runtime, Character, Scene & Hybrid Components
 export * from '../runtime/three';
 export * from '../runtime/hybrid';
+export * from '../runtime/scene';
+export {
+  Character,
+  CharacterPart,
+  CharacterAction,
+  CharacterAnimator,
+  FacialAnimator,
+  LipSyncAnimator,
+  AnimationClip,
+  AnimationBlend,
+  IKController,
+  CharacterPath,
+  SVGCharacterImporter,
+  SVGPartExtractor,
+  RigEditorPreview,
+  parseLayeredSVG,
+  solveTwoBoneIK,
+  evaluateActionPose,
+  evaluateActions,
+  interpolatePose,
+  blendPoses,
+  resolveFacialState,
+  computeDeterministicBlink,
+  evaluateLipSync,
+} from '../runtime/character';

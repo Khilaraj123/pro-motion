@@ -1,0 +1,21 @@
+{
+  "id": "city-parallax",
+  "name": "Parallax Metro Skyline",
+  "type": "2d",
+  "groundPlaneY": 880,
+  "palette": {
+    "skyTop": "#070B12",
+    "skyBottom": "#0F172A",
+    "farBuildings": "#1E293B",
+    "midBuildings": "#111827",
+    "sidewalk": "#334155",
+    "accent": "#00ADD8"
+  },
+  "layers": [
+    { "id": "sky", "depthFactor": 0.05 },
+    { "id": "far-skyline", "depthFactor": 0.25 },
+    { "id": "mid-skyline", "depthFactor": 0.55 },
+    { "id": "street-plane", "depthFactor": 1.0 },
+    { "id": "foreground-poles", "depthFactor": 1.45 }
+  ]
+}

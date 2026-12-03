@@ -17,6 +17,7 @@
     "components",
     "presets",
     "templates",
-    "examples"
+    "examples",
+    "runtime"
   ]
 }

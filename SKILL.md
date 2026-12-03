@@ -192,10 +192,56 @@ Run `npx remotion preview` or `npx remotion render` on any composition:
 9. **`ExplodedCpu`** (10s, 16:9): Microprocessor layers separating in 3D space, camera zooming through layers, annotations, reassembly.
 10. **`HybridSpace`** (10s, 16:9): 2D orbital schematic vector cross-fading into real-time 3D orbital mechanics.
 
+### Character Animation, Rigging & Hybrid 2D/3D Compositions
+11. **`CartoonParkDemo`** (10s, 16:9): Cartoon character walking, waving, and talking with timed viseme lip-sync in a 2D park.
+12. **`AnimeActionDemo`** (10s, 16:9): Anime-inspired character with facial expressions, animate-on-2s, speed lines, and `CameraDirector`.
+13. **`ParallaxCityWalkDemo`** (10s, 16:9): Character walking across a 5-plane parallax 2D city.
+14. **`CharacterIn3DCityDemo`** (10s, 16:9): Articulated 2D character walking inside a 3D city with perspective-synced camera tracking.
+15. **`Mascot3DProductDemo`** (10s, 16:9): 2D mascot interacting with a 3D product turntable.
+16. **`MultiSceneContinuityDemo`** (12s, 16:9): Multi-scene continuity with carried prop and 5 transitions (`wipe`, `parallax`, `zoom`, `object-driven`, `cross-dissolve`).
+17. **`ImportedSVGRigDemo`** (10s, 16:9): Layered SVG imported via `SVGCharacterImporter`, inspected with `RigEditorPreview`, and animated.
+
 ---
 
-## Comprehensive 3D Documentation
+## Character Animation, Rigging & Camera Engine
 
+- **Rigging & SVG Import** (`runtime/character/`):
+  - `Character`, `CharacterRig`, `CharacterPart`, `CharacterPose`, `CharacterAction`, `CharacterAnimator`, `IKController`, `CharacterPath`
+  - `FacialAnimator`, `LipSyncAnimator` (6 expressions, deterministic blink, viseme cues)
+  - `SVGCharacterImporter`, `SVGPartExtractor`, `RigEditorPreview`, and CLI `node scripts/import-svg-character.js <input.svg> <name>`
+  - 17 deterministic actions (`idle`, `walk`, `run`, `jump`, `fall`, `wave`, `point`, `talk`, `think`, `laugh`, `cry`, `nod`, `shakeHead`, `lookAround`, `sit`, `stand`, `turnAround`) across 6 styles (`anime`, `cartoon`, `educational`, `cutout`, `motion-comic`, `hybrid`).
+- **Camera & Scene Continuity** (`runtime/scene/`):
+  - `Camera2D`, `Camera3D`, `CameraDirector` (12 cinematic shot presets)
+  - `SceneDirector`, `SceneTransition` (12 seekable transitions), `AnimatedProp`
+- **2D Characters in 3D Worlds** (`runtime/hybrid/`):
+  - `HybridScene`, `CharacterIn3DWorld` (`overlay`, `billboard`, `svg-plane`)
+
+---
+
+## Creative Intelligence & Professional Production System
+
+`pro-motion` integrates a modular creative knowledge base (`knowledge/INDEX.md`) and TypeScript production engine (`runtime/creative/`) so every video is directed with industry principles across animation, motion graphics, character/anime craft, cinematography, visual design, sound design, storytelling, and 3D production:
+
+- **Context-Aware Knowledge Retrieval**: Never load the entire `knowledge/` directory at once. Run `node scripts/query-knowledge.js --query "<scene description>"` (or call `queryKnowledge()` in `runtime/creative/knowledgeIndex.ts`) to retrieve only the relevant discipline modules.
+- **Principle Application Engine** (`runtime/creative/principleEngine.ts`): Use `recommendPrinciples(context)` and the 10-question `SceneCreativeBrief` (`validateSceneBrief`) to translate principles into per-scene decisions without mechanically applying every principle everywhere.
+- **Reusable Creative Profiles** (`runtime/creative/creativeProfiles.ts`, `profiles/`): Lock down 14 visual/motion/sound direction tokens across videos using built-in profiles (`technical-explainer`, `swiss-editorial`, `anime-action`, `cartoon-character`, `cinematic-3d-product`, `space-science`) or custom profiles via `node scripts/creative-profile.js`.
+- **Cinematography Intent Library** (`runtime/creative/cinematography.ts`): Select `CameraDirector` shots by storytelling intent (`selectShotForIntent`, `buildCameraCueFromIntent`) rather than decorative camera motion.
+- **Quality & Production Profiles** (`runtime/creative/productionProfiles.ts`): Support `fast`, `standard`, and `premium` quality levels via `resolveProductionProfile(level, constraints)`, adapting cleanly to hardware/Blender availability.
+- **Structured Creative Critique** (`runtime/creative/critique.ts`): Always inspect rendered frames and playback—never code alone—and audit Visual Design, Animation, Cinematography, Sound, and Storytelling with `buildCritiqueReport()`.
+
+---
+
+## Comprehensive Documentation
+
+- [Creative Knowledge Base Index](knowledge/INDEX.md)
+- [Creative Direction & Production Profiles Workflow](workflows/creative-direction.md)
+- [Sound Design & Synchronization Workflow](workflows/sound-design.md)
+- [Quality Assurance & Structured Critique Workflow](workflows/quality-assurance.md)
+
+- [Character Engine Reference](docs/character-engine.md)
+- [Character Rigging & SVG Import Workflow](workflows/character-rigging.md)
+- [Character Animation & Facial Workflow](workflows/character-animation.md)
+- [Camera Direction & Scene Continuity Workflow](workflows/camera-and-scenes.md)
 - [3D Architecture Guide](docs/3d-architecture.md)
 - [3D Model Library & Catalog](docs/model-library.md)
 - [3D Troubleshooting Guide](docs/troubleshooting.md)

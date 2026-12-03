@@ -1,0 +1,76 @@
+{
+  "characterId": "astro-scout",
+  "name": "astro-scout",
+  "version": "1.0.0",
+  "viewBox": {
+    "width": 240,
+    "height": 380
+  },
+  "groundPlaneY": 361,
+  "root": {
+    "id": "root",
+    "name": "Root",
+    "pivot": [
+      120,
+      357.2
+    ],
+    "children": [
+      {
+        "id": "torso",
+        "name": "Torso",
+        "partKey": "torso",
+        "pivot": [
+          120,
+          228
+        ],
+        "children": [
+          {
+            "id": "head",
+            "name": "Head",
+            "partKey": "head",
+            "pivot": [
+              120,
+              114
+            ]
+          },
+          {
+            "id": "leftUpperArm",
+            "name": "Left Arm",
+            "partKey": "leftUpperArm",
+            "pivot": [
+              96,
+              144.4
+            ]
+          },
+          {
+            "id": "rightUpperArm",
+            "name": "Right Arm",
+            "partKey": "rightUpperArm",
+            "pivot": [
+              144,
+              144.4
+            ]
+          },
+          {
+            "id": "leftUpperLeg",
+            "name": "Left Leg",
+            "partKey": "leftUpperLeg",
+            "pivot": [
+              105.6,
+              231.79999999999998
+            ]
+          },
+          {
+            "id": "rightUpperLeg",
+            "name": "Right Leg",
+            "partKey": "rightUpperLeg",
+            "pivot": [
+              134.4,
+              231.79999999999998
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}
