@@ -165,6 +165,17 @@ Pre-verified binary models stored in `assets/3d/models/` and cataloged in `asset
 
 ---
 
+## SVG Asset Creation (`universal-svg-skill`)
+
+> [!IMPORTANT]
+> Whenever the user asks to create SVG assets—or whenever `pro-motion` needs custom SVG characters, illustrations, diagrams, icons, logos, or layered animation graphics—**always read and use [`universal-svg-skill/SKILL.md`](universal-svg-skill/SKILL.md)**.
+
+- **Specializations**: `character-design.md`, `animation-assets.md`, `illustration.md`, `diagrams-and-infographics.md`, `icons-and-logos.md`, `ui-graphics.md` inside `universal-svg-skill/specializations/`.
+- **Validation & Preview**: Run `universal-svg-skill/scripts/validate_svg.py`, `check_ids.py`, `check_references.py`, `inspect_bounds.py`, and `render_preview.py` alongside `node scripts/validate-assets.js`.
+- **Workflow**: [workflows/svg-asset-creation.md](workflows/svg-asset-creation.md)
+
+---
+
 ## Sculta 3D & 2.5D Asset Generation (`/sculta`) & Blender Bridge
 
 - **Custom 3D & 2.5D Models (`/sculta`)**: When a 3D or 2.5D scene/video requires custom 3D models not present in `assets/3d/manifest.json` (mechanical parts, gears, enclosures, lofts, pipes, extruded 2.5D shapes, `text3d`, stylized props, or multi-part assemblies), use **Sculta** (`sculta` MCP or `npx -y sculta-3d`) to generate strict watertight (`WT=ok NM=0`) `.glb` assets with PBR materials and 4-view `.png` previews, validate with `node scripts/validate-models.js`, and load via `<GLBModel>` or `HybridScene`.
@@ -247,6 +258,7 @@ Run `npx remotion preview` or `npx remotion render` on any composition:
 - [3D Architecture Guide](docs/3d-architecture.md)
 - [3D Model Library & Catalog](docs/model-library.md)
 - [3D Troubleshooting Guide](docs/troubleshooting.md)
+- [SVG Asset Creation Workflow (universal-svg-skill)](workflows/svg-asset-creation.md)
 - [Sculta 3D & 2.5D Modeling Workflow](workflows/sculta-3d-modeling.md)
 - [3D Asset Acquisition Workflow](workflows/3d-asset-acquisition.md)
 - [3D Asset Generation Workflow](workflows/3d-asset-generation.md)

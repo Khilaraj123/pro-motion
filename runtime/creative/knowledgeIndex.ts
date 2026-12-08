@@ -205,6 +205,14 @@ export const KNOWLEDGE_CATALOG: KnowledgeModuleEntry[] = [
 
   // Visual Design
   {
+    id: 'vd-svg-studio',
+    discipline: 'visual-design',
+    path: 'universal-svg-skill/SKILL.md',
+    title: 'Universal SVG Studio (SVG Asset Creation)',
+    keywords: ['svg', 'vector', 'illustration', 'icon', 'logo', 'diagram', 'character-rig', 'universal-svg-skill', 'validate-svg'],
+    summary: 'Master workflow for creating, rigging, validating, and previewing all custom SVG assets.',
+  },
+  {
     id: 'vd-color',
     discipline: 'visual-design',
     path: 'knowledge/visual-design/color-theory.md',

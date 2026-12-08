@@ -1,7 +1,7 @@
 # Character Import & 2D Skeletal Rigging Workflow
 
 ## 1. Preparing Layered SVG Characters
-For automatic joint articulation, organize SVG layers in Inkscape or Illustrator using named `<g>` groups (`id` or `inkscape:label`):
+Author custom character SVGs using [`universal-svg-skill`](../universal-svg-skill/SKILL.md) (specifically [`specializations/character-design.md`](../universal-svg-skill/specializations/character-design.md) and [`workflows/svg-asset-creation.md`](svg-asset-creation.md)). For automatic joint articulation, organize SVG layers using named `<g>` groups (`id` or `inkscape:label`):
 - `head`, `hair`, `eyes`, `eyebrows`, `mouth`
 - `torso`
 - `leftUpperArm`, `leftLowerArm`, `rightUpperArm`, `rightLowerArm`
