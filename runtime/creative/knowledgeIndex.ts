@@ -334,9 +334,9 @@ export const KNOWLEDGE_CATALOG: KnowledgeModuleEntry[] = [
     id: '3d-modeling',
     discipline: 'three-dimensional-design',
     path: 'knowledge/three-dimensional-design/modeling.md',
-    title: '3D Modeling, Topology & Asset Routing',
-    keywords: ['3d', 'modeling', 'topology', 'glb', 'gltf', 'blender', 'procedural', 'mesh'],
-    summary: 'Procedural Three.js vs verified GLB models vs Blender bridge.',
+    title: '3D Modeling, Sculta & Asset Routing',
+    keywords: ['3d', '2.5d', 'sculta', 'modeling', 'topology', 'glb', 'gltf', 'cad', 'gear', 'enclosure', 'extrude', 'boolean', 'blender', 'procedural', 'mesh'],
+    summary: 'Sculta headless 3D/2.5D .glb generation, procedural Three.js, verified GLB models, and Blender bridge.',
   },
   {
     id: '3d-lighting',

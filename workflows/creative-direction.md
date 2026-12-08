@@ -50,4 +50,4 @@ For every scene, answer the 10-question `SceneCreativeBrief` (`runtime/creative/
 ---
 
 ## 5. The 13-Step Production Pipeline
-1. Interpret creative brief -> 2. Identify audience & core takeaway -> 3. Develop concept & `CreativeProfile` -> 4. Storyboard -> 5. Shot list & scene structure -> 6. Plan characters/props/3D assets -> 7. Animation & camera direction -> 8. Sound design & music direction -> 9. Implement Remotion compositions -> 10. Render previews -> 11. Inspect rendered frames & playback -> 12. Structured Critique & refine -> 13. Final render.
+1. Interpret creative brief -> 2. Identify audience & core takeaway -> 3. Develop concept & `CreativeProfile` -> 4. Storyboard -> 5. Shot list & scene structure -> 6. Plan characters/props/3D assets (use `/sculta` via `workflows/sculta-3d-modeling.md` when custom 3D or 2.5D `.glb` models are needed) -> 7. Animation & camera direction -> 8. Sound design & music direction -> 9. Implement Remotion compositions -> 10. Render previews -> 11. Inspect rendered frames & playback -> 12. Structured Critique & refine -> 13. Final render.

@@ -71,10 +71,10 @@ When approaching a motion graphics project, select the appropriate medium based 
 |  - 2D/3D/Hybrid Routing    |  - Embedded universal-svg   |  - Camera, Lighting & Environments   |
 |  - Phased User Approval    |  - 24 Developer Tech Logos  |  - Procedural Geometry Fallbacks     |
 +----------------------------+-----------------------------+--------------------------------------+
-|  4. DESIGN SYSTEM & PRESETS|  5. BLENDER & ASSET BRIDGE  |  6. QUALITY ASSURANCE                |
-|  - Anti-Vibecoding Palettes|  - Blender CLI Detection    |  - Binary GLB & SVG Validators       |
-|  - 10 3D Visual Presets    |  - Procedural Auto-Fallback |  - TypeScript Zero-Error Guarantee   |
-|  - Kinetic Typography Presets- Verified GLB Manifest.json |  - Lossless Headless Rendering     |
+|  4. DESIGN SYSTEM & PRESETS|  5. SCULTA, BLENDER & ASSETS  |  6. QUALITY ASSURANCE                |
+|  - Anti-Vibecoding Palettes|  - Sculta Headless 3D / 2.5D |  - Binary GLB & SVG Validators       |
+|  - 10 3D Visual Presets    |  - Blender CLI Detection     |  - TypeScript Zero-Error Guarantee   |
+|  - Kinetic Typography Presets- Verified GLB Manifest.json  |  - Lossless Headless Rendering     |
 +-------------------------------------------------------------------------------------------------+
 ```
 
@@ -165,11 +165,13 @@ Pre-verified binary models stored in `assets/3d/models/` and cataloged in `asset
 
 ---
 
-## Blender Bridge & Fallback Engine
+## Sculta 3D & 2.5D Asset Generation (`/sculta`) & Blender Bridge
 
-- Detection: [`scripts/check-blender.js`](scripts/check-blender.js) checks `BLENDER_PATH`, system `PATH`, and standard OS install locations.
-- Status API: [`runtime/three/blender-bridge.ts`](runtime/three/blender-bridge.ts) provides runtime queries.
-- **Blender is Optional**: When absent, the engine seamlessly uses procedural Three.js geometry and verified GLB assets.
+- **Custom 3D & 2.5D Models (`/sculta`)**: When a 3D or 2.5D scene/video requires custom 3D models not present in `assets/3d/manifest.json` (mechanical parts, gears, enclosures, lofts, pipes, extruded 2.5D shapes, `text3d`, stylized props, or multi-part assemblies), use **Sculta** (`sculta` MCP or `npx -y sculta-3d`) to generate strict watertight (`WT=ok NM=0`) `.glb` assets with PBR materials and 4-view `.png` previews, validate with `node scripts/validate-models.js`, and load via `<GLBModel>` or `HybridScene`.
+  - Workflow: [workflows/sculta-3d-modeling.md](workflows/sculta-3d-modeling.md)
+- **Blender Detection**: [`scripts/check-blender.js`](scripts/check-blender.js) checks `BLENDER_PATH`, system `PATH`, and standard OS install locations.
+- **Status API**: [`runtime/three/blender-bridge.ts`](runtime/three/blender-bridge.ts) provides runtime queries.
+- **Blender is Optional**: When absent, use **Sculta** for custom watertight `.glb` models, procedural Three.js geometry, and verified GLB assets.
 - Workflow: [workflows/blender-workflow.md](workflows/blender-workflow.md)
 
 ---
@@ -245,6 +247,7 @@ Run `npx remotion preview` or `npx remotion render` on any composition:
 - [3D Architecture Guide](docs/3d-architecture.md)
 - [3D Model Library & Catalog](docs/model-library.md)
 - [3D Troubleshooting Guide](docs/troubleshooting.md)
+- [Sculta 3D & 2.5D Modeling Workflow](workflows/sculta-3d-modeling.md)
 - [3D Asset Acquisition Workflow](workflows/3d-asset-acquisition.md)
 - [3D Asset Generation Workflow](workflows/3d-asset-generation.md)
 - [Blender Integration Workflow](workflows/blender-workflow.md)

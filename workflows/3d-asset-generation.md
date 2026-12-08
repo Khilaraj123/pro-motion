@@ -1,7 +1,9 @@
 # 3D Procedural Asset Generation Workflow
 
 ## 1. Overview
-When external 3D models are unavailable or unsuited for stylized mathematical precision, the `pro-motion` engine generates procedural 3D geometry directly inside Three.js / React Three Fiber. This approach guarantees zero external file dependencies, sub-millisecond loading, and 100% parameterization.
+When existing curated `.glb` models (`assets/3d/manifest.json`) do not cover a scene's needs:
+1. **Use Sculta (`/sculta`) first** (`workflows/sculta-3d-modeling.md`) whenever a **3D or 2.5D scene/video** requires custom watertight `.glb` models—mechanical parts, gears, enclosures, brackets, pipes, lofts, extruded 2.5D vector shapes (`extrude2d`, `text3d`), or multi-part assemblies with PBR materials.
+2. **Use Procedural Three.js / R3F** (below) when you need simple geometric primitives, 10,000+ instanced particles, or continuous frame-driven geometry morphing.
 
 ---
 
